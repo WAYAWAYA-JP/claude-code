@@ -1,5 +1,735 @@
 [
   {
+    "id": "note-ned32d1200dad",
+    "title": "【初心者向け解説】Meta Muse AIとは？使い方・料金・できることを初心者向けに解説",
+    "url": "https://note.com/hiro_seki/n/ned32d1200dad",
+    "content": "こんにちは！ヒロです！Xで話題になっているMetaのAIエージェント「Muse AI」を見て、ChatGPTとの違いや、実際にどこまで作業を任せられるのか気になっていませんか。続きをみる",
+    "author": "hiro_seki",
+    "publishedAt": "2026-12-16T06:02:25.000Z",
+    "fetchedAt": "2026-12-18T11:56:06.928Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-n34e05bf4d361",
+    "title": "AIについていけない5つの原因とは？焦りを解消する考え方と具体的な対策を解説",
+    "url": "https://note.com/hiro_seki/n/n34e05bf4d361",
+    "content": "こんにちは！ヒロです！毎週のように新しいAIツールや機能が登場し、続きをみる",
+    "author": "hiro_seki",
+    "publishedAt": "2026-12-17T10:06:10.000Z",
+    "fetchedAt": "2026-12-18T11:56:06.928Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-nc16aefd878a4",
+    "title": "【最新版】GPT-6.3 Astraとは？特徴・料金・使い方やGPT-6.2との違いを徹底解説",
+    "url": "https://note.com/hiro_seki/n/nc16aefd878a4",
+    "content": "こんにちは！ヒロです！OpenAIは2026年12月11日、新しいAIモデル「GPT-6.3 Astra」を発表しました。続きをみる",
+    "author": "hiro_seki",
+    "publishedAt": "2026-12-18T06:32:06.000Z",
+    "fetchedAt": "2026-12-18T11:56:06.928Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-n5ed48aa83a7b",
+    "title": "会社員がnoteで月1万円を目指す3ステップ",
+    "url": "https://note.com/monetize_tips/n/n5ed48aa83a7b",
+    "content": "毎日の満員電車に揺られながら、会社員としての給料だけで生活することに、小さな不安を感じていませんか。副業をしてみたいけれど、何から始めていいかわからない。そんなあなたへ。文章を書くことが特別なスキルではなくても、noteなら月1万円を目指す副業を始められます。特別な才能や有名人としての実績は必要ありません。会社員としての毎日の経験や、ちょっとした失敗談こそが、誰かにとって価値のある情報になります。",
+    "author": "monetize_tips",
+    "publishedAt": "2026-11-19T11:00:28.000Z",
+    "fetchedAt": "2026-12-18T11:56:06.350Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-n89a1c9a59e5f",
+    "title": "有料記事が売れない？無料から自然につなぐ導線の作り方",
+    "url": "https://note.com/monetize_tips/n/n89a1c9a59e5f",
+    "content": "はじめての有料記事を書いたのに、まったく売れなくて悩んでいませんか。無料記事は読まれるのに、その先でそっと閉じられてしまうのは、読み手を案内する道すべが足りないからかもしれません。せっかく書いたあなたの記事を、読者が迷わずに最後まで進める仕組みを一緒に作っていきましょう。この記事でわかること・無料から有料へスムーズに移動してもらうための3つのステップ・読者が「ここから先を読みたい」と思う瞬間の作り",
+    "author": "monetize_tips",
+    "publishedAt": "2026-11-20T11:00:34.000Z",
+    "fetchedAt": "2026-12-18T11:56:06.350Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-nc44998dab157",
+    "title": "note有料記事の値段、いくらにすべき？初心者の迷いを解決する決め方",
+    "url": "https://note.com/monetize_tips/n/nc44998dab157",
+    "content": "初めてnoteで有料記事を書いたとき、値段をいくらにするか本当に悩んだ経験はありませんか。高すぎると売れない気がするし、安すぎると自分の労報が報われないような気がして、下書きのまま何日も止まってしまう。私も最初は500円にするか100円にするかで、まる一日頭を抱えていました。でも、noteの値段の決め方には、ちゃんとした基準があるんです。感覚で決めて後から後悔する前に、読者も自分も納得できる価格設",
+    "author": "monetize_tips",
+    "publishedAt": "2026-11-21T11:00:28.000Z",
+    "fetchedAt": "2026-12-18T11:56:06.350Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-n03feb72ea435",
+    "title": "MiniMax H3の高速化が乱立してて結局どれ使えばいいの",
+    "url": "https://note.com/yuki_ii/n/n03feb72ea435",
+    "content": "MiniMax H3が盛り上がっているのは嬉しいことだけど、高速化の方法がありすぎん？続きをみる",
+    "author": "Yuki",
+    "publishedAt": "2026-09-11T23:44:49.000Z",
+    "fetchedAt": "2026-12-18T11:56:05.838Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-n95aada32b161",
+    "title": "ComfyUI Qwen-Image2.1 ControlNetや複数画像参照で生成画像を思いどおりに",
+    "url": "https://note.com/yuki_ii/n/n95aada32b161",
+    "content": "久しぶりに画像生成もやってみてます。今回は、やや肌色多めなので閲覧にはご注意ください。続きをみる",
+    "author": "Yuki",
+    "publishedAt": "2026-10-11T14:55:02.000Z",
+    "fetchedAt": "2026-12-18T11:56:05.838Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-n27b68e18ce25",
+    "title": "Qwen-Image2.1 ControlNet 参照画像の同一性を維持してDepthで書き換えられる",
+    "url": "https://note.com/yuki_ii/n/n27b68e18ce25",
+    "content": "前回もQwen-Image2.1のControlNetをやってみましたが、使いやすそうなカスタムノードがあったので、今回はそれをやってみます。続きをみる",
+    "author": "Yuki",
+    "publishedAt": "2026-10-31T08:59:00.000Z",
+    "fetchedAt": "2026-12-18T11:56:05.838Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-n1f69f3101665",
+    "title": "PhotoCraft を試してみよう！ Adobe の Photoshop に代わる オープンソース の無料アプリ 【画像編集ソフト】",
+    "url": "https://note.com/ai_image_journey/n/n1f69f3101665",
+    "content": "はじめにこんにちは、きまま / Easygoing です。続きをみる",
+    "author": "きまま / Easygoi...",
+    "publishedAt": "2026-11-06T23:37:35.000Z",
+    "fetchedAt": "2026-12-18T11:56:05.272Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-n3e6ab059bd70",
+    "title": "ローカル高速画像編集！ HiDream-O1-Image_clear_v2 を試してみよう！ 【画像生成AI】",
+    "url": "https://note.com/ai_image_journey/n/n3e6ab059bd70",
+    "content": "はじめにこんにちは、きまま / Easygoing です。続きをみる",
+    "author": "きまま / Easygoi...",
+    "publishedAt": "2026-11-21T08:08:56.000Z",
+    "fetchedAt": "2026-12-18T11:56:05.272Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-nf1c5b870a0ab",
+    "title": "MOSS-Image-8steps_clear を公開！ 肌色を明るく描写する高速なアニメ向きモデル 【画像生成 AI】",
+    "url": "https://note.com/ai_image_journey/n/nf1c5b870a0ab",
+    "content": "はじめにこんにちは、きまま / Easygoing です。続きをみる",
+    "author": "きまま / Easygoi...",
+    "publishedAt": "2026-12-04T08:05:14.000Z",
+    "fetchedAt": "2026-12-18T11:56:05.272Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-ndda8ee181e50",
+    "title": "Godot＋VRM・VOICEVOX・Whisperをどうつなぐか ― ノートPCでアバターと声で話す仕組みを、試す前に「司令塔と5つの差し込み口」で組み立てた",
+    "url": "https://note.com/yaoyoroztech/n/ndda8ee181e50",
+    "content": "こんにちは！YaroTechです。6月に、ノートPCの中だけで、AIと声で話す仕組みを作りました。話し終えてからAIが話し出すまで、1.27秒。そのときに残ったのが、「アバターをどう付けるか」でした。続きをみる",
+    "author": "YaroTech",
+    "publishedAt": "2026-12-16T08:25:15.000Z",
+    "fetchedAt": "2026-12-18T11:56:04.965Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-nf0a0f58d20bc",
+    "title": "間接的プロンプトインジェクションとは ― AIが読んだページやメールに「指示」が紛れ込む。チャット・デスクトップアプリ・AIブラウザ・ローカルLLMで、気をつける所はどう違うか",
+    "url": "https://note.com/yaoyoroztech/n/nf0a0f58d20bc",
+    "content": "こんにちは！YaroTechです。生成AIに、メールやフォルダやWebをつないで仕事を頼むことが増えました。便利になったぶん、「AIが読んだものの中に、だれかの指示が紛れていたらどうなるのか」が気になっていました。これを、間接的プロンプトインジェクションと呼びます。続きをみる",
+    "author": "YaroTech",
+    "publishedAt": "2026-12-17T09:28:03.000Z",
+    "fetchedAt": "2026-12-18T11:56:04.965Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-nc71f8fcae210",
+    "title": "LokalBot・Devot・Granite Switch ― 会議メモやノートをAIに見せるMCPが2日で3つ。入れる前に置き場所を開いたら、Windowsで試せるのは1つだけだった",
+    "url": "https://note.com/yaoyoroztech/n/nc71f8fcae210",
+    "content": "こんにちは！YaroTechです。「先週の会議で、何が決まったんだっけ」。これを、AIに聞けたら楽だと思いませんか。続きをみる",
+    "author": "YaroTech",
+    "publishedAt": "2026-12-18T06:18:37.000Z",
+    "fetchedAt": "2026-12-18T11:56:04.965Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-ne70e7f0bcda9",
+    "title": "ROMOMO（RMM）の概要 - RoboParty のオープンソースなロボット用アクチュエータ",
+    "url": "https://note.com/npaka/n/ne70e7f0bcda9",
+    "content": "ROMOMO（RMM）の概要をまとめました。続きをみる",
+    "author": "npaka",
+    "publishedAt": "2026-12-18T07:12:39.000Z",
+    "fetchedAt": "2026-12-18T11:56:04.660Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-nbaacdcee3671",
+    "title": "rekordbox 入門 (2) - PERFORMANCE モードの各ボタンの使い方",
+    "url": "https://note.com/npaka/n/nbaacdcee3671",
+    "content": "PERFORMANCE モードの各ボタンの使い方をまとめました。続きをみる",
+    "author": "npaka",
+    "publishedAt": "2026-12-18T05:04:35.000Z",
+    "fetchedAt": "2026-12-18T11:56:04.660Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-n4bbc7ede7d2b",
+    "title": "rekordbox 入門 (3) - DDJ-FLX4 の各ボタンの使い方",
+    "url": "https://note.com/npaka/n/n4bbc7ede7d2b",
+    "content": "「rekordbox」で「DDJ-FLX4」を使うときの各ボタンの役割を、図を見ながら紹介します。続きをみる",
+    "author": "npaka",
+    "publishedAt": "2026-12-18T09:11:13.000Z",
+    "fetchedAt": "2026-12-18T11:56:04.659Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-n57a37776dffa",
+    "title": "花畑で再会したくまさんと、GPSより先に信じる力の話",
+    "url": "https://note.com/kuzukumasan9/n/n57a37776dffa",
+    "content": "一枚のイラストから、始まった。木々の隙間から光が差し込む森を抜けた先に、白い花でいっぱいの原っぱが広がっている。小さなくまが、大きなくまに向かって小さな手を伸ばしている。「やっと会えたね」——短いその言葉に、二匹のあいだにあった時間の分だけの重みが乗っていた。                          \nやっと会えたね🙌 pic.twitter.com/9sXAH757f4— クズなくま",
+    "author": "クズなくまさん",
+    "publishedAt": "2026-07-01T21:59:53.000Z",
+    "fetchedAt": "2026-12-18T11:56:04.155Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-n71dc734557b6",
+    "title": "最後に、理由もなく飛び込んだのはいつだった？",
+    "url": "https://note.com/kuzukumasan9/n/n71dc734557b6",
+    "content": "「満タンまで待てない……」そうつぶやいた主に、くまさんはすぐ食いついた。大きなくまがホースを構え、小さなくまが待ちきれない顔で水を見つめている一枚。もくもくの入道雲が空を占領し、遠くには飛行機雲が一本、まっすぐ伸びていく。絶好の水遊び日和だった。ふたりの視線は、自然とあの水しぶきに吸い寄せられていった。                          \n満タンまで待てない… pic.twitte",
+    "author": "クズなくまさん",
+    "publishedAt": "2026-07-09T10:07:22.000Z",
+    "fetchedAt": "2026-12-18T11:56:04.155Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-neb075fbfe340",
+    "title": "はじめまして、クズなくまさんです！",
+    "url": "https://note.com/kuzukumasan9/n/neb075fbfe340",
+    "content": "はじめましてこのくまさんの名前は「クズなくまさん」です！続きをみる",
+    "author": "クズなくまさん",
+    "publishedAt": "2026-10-04T09:54:04.000Z",
+    "fetchedAt": "2026-12-18T11:56:04.155Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "qiita-9d9e7bb1ef399f448c09",
+    "title": "Amazon Bedrockに来るかもしれないAIチップ「Cerebras」の性能",
+    "url": "https://qiita.com/ys-yoshida/items/9d9e7bb1ef399f448c09",
+    "content": "## はじめに\n\nさいきんAWS と Cerebras の提携拡大がちょこちょこ報じられ、\n今後 Amazon Bedrock から Cerebras の高速推論が使えるようになる...かもしれません！\n\nhttps://futurumgroup.com/insights/aws-rises-to-the-agentic-ai-moment-with-cerebras-integration-fo",
+    "author": "ys-yoshida",
+    "publishedAt": "2026-12-18T11:40:47.000Z",
+    "fetchedAt": "2026-12-18T11:56:03.883Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "AWS",
+      "bedrock",
+      "cerebras",
+      "AI",
+      "LLM"
+    ]
+  },
+  {
+    "id": "qiita-efcd66d916981feded92",
+    "title": "OpenAI「GPT-6.3-Astra」が RouterBase に登場（公式定価 20% オフ）：1.05M コンテキスト・128K 出力・Responses API ツール呼び出し完全対応",
+    "url": "https://qiita.com/routerbase/items/efcd66d916981feded92",
+    "content": "複雑なリポジトリ全体のリファクタリングや高難度の推論・エージェント運用では、長い入力を保ったまま安定したツール呼び出しと構造化出力を返せるかが鍵になります。\n\nOpenAI の最上位フロンティアモデル **GPT-6.3-Astra**（`openai/gpt-6.3-astra`）が RouterBase で利用可能になりました。OpenAI 互換の 1 本の API キーで、標準・長文コンテキ",
+    "author": "routerbase",
+    "publishedAt": "2026-12-18T09:57:57.000Z",
+    "fetchedAt": "2026-12-18T11:56:03.883Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "OpenAI",
+      "LLM",
+      "API",
+      "AI",
+      "RouterBase"
+    ]
+  },
+  {
+    "id": "qiita-13fccf1a525ebbff46ff",
+    "title": "AIエージェントがSQLデータベースから「もっともらしい誤った数字」を返してしまう5つの原因と設計上の対策",
+    "url": "https://qiita.com/datahashi/items/13fccf1a525ebbff46ff",
+    "content": "5テーブル程度のデモ環境なら、LLMをデータウェアハウスに繋ぐのは拍子抜けするほど簡単です。`CREATE TABLE` 文を渡し、`run_sql` ツールを生やし、「先四半期のEMEAの純売上は？」と尋ねれば、2秒ほどで綺麗な `SELECT` 文を書いて答えを返してくれます。\n\nところが、同じエージェントを本番のウェアハウス（50テーブル以上、論理削除、スナップショット残高、複数粒度のJOI",
+    "author": "datahashi",
+    "publishedAt": "2026-12-18T09:34:19.000Z",
+    "fetchedAt": "2026-12-18T11:56:03.883Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "AI",
+      "MCP",
+      "SQL",
+      "データエンジニアリング",
+      "LLM"
+    ]
+  },
+  {
+    "id": "qiita-2f56302e6438403ea027",
+    "title": "Costing Embeddings and Chat as One Answer",
+    "url": "https://qiita.com/nrouter_ai1991/items/2f56302e6438403ea027",
+    "content": "Disclosure: nRouter is the gateway described here.\n\nRetrieval-augmented generation was defined as two operations — retrieve over a dense index, then condition a generator on what came back — and every",
+    "author": "nrouter_ai1991",
+    "publishedAt": "2026-12-18T09:28:03.000Z",
+    "fetchedAt": "2026-12-18T11:56:03.883Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "LLM",
+      "AI",
+      "rag",
+      "API",
+      "devops"
+    ]
+  },
+  {
+    "id": "qiita-6f92ea0149f7966386ea",
+    "title": "Gemini 4 Helium の GCP SKU 露出と DeepSeek V4.1 Flash（1214）から見る、並列ツール時代のモデル使い分け",
+    "url": "https://qiita.com/yoxi957/items/6f92ea0149f7966386ea",
+    "content": "## 要点\n\n12月中旬にかけて、推論モデルとエージェント向け実行モデルの更新が立て続けに見えています。Google Cloud の SKU カタログ上で「Gemini 4 Helium」とみられるエントリが確認されたほか、オープンウェイト側では DeepSeek V4.1 Flash の 1214 アップデートが既存の API 互換のまま並列ツール呼び出しと端末操作ベンチマーク（Terminal",
+    "author": "yoxi957",
+    "publishedAt": "2026-12-18T09:09:26.000Z",
+    "fetchedAt": "2026-12-18T11:56:03.883Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "AI",
+      "LLM",
+      "エージェント",
+      "設計メモ"
+    ]
+  },
+  {
+    "id": "qiita-85264d16b1f6c177547d",
+    "title": "MolmoWeb2を読みました：2Bから27Bまで完全公開のWebエージェントは、実サイトでの強化学習で何が変わるのか",
+    "url": "https://qiita.com/nebourocket/items/85264d16b1f6c177547d",
+    "content": "※PR：本記事にはAmazonアソシエイトリンクが含まれます。\n\nこんにちは。今回は、ブラウザを直接操作してオンラインの作業を進める「Webエージェント」について、かなり読み応えのある論文を読んだので、私なりに整理してみたいと思います。\n\n対象は、Peter Sushkoさん、Guang Yangさん、Mingqian Zhengさん、Shakti Senthilさん、Zixian Maさん、Ha",
+    "author": "nebourocket",
+    "publishedAt": "2026-12-18T03:25:24.000Z",
+    "fetchedAt": "2026-12-18T11:56:02.653Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "機械学習",
+      "LLM",
+      "AIエージェント",
+      "強化学習",
+      "マルチモーダル"
+    ]
+  },
+  {
+    "id": "qiita-4415cf1c56019ee5d987",
+    "title": "ハイパーパラメータチューニングとは？基礎から応用までわかりやすく解説",
+    "url": "https://qiita.com/mrmrmr/items/4415cf1c56019ee5d987",
+    "content": "\n## ハイパーパラメータチューニングとは\n\nモデルの性能を最大化するための重要な設定値を最適化するプロセス。機械学習やディープラーニングを学ぶ際に、非常に重要な概念です。\n\n### 基本的な定義\n\nハイパーパラメータチューニング（Hyperparameter Tuning）は、学習率、正則化強度、ツリー深度など、学習前に設定すべきパラメータを最適化するプロセスです。グリッドサーチやベイズ最適化が",
+    "author": "mrmrmr",
+    "publishedAt": "2026-12-17T15:59:49.000Z",
+    "fetchedAt": "2026-12-18T11:56:02.653Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "G検定",
+      "機械学習",
+      "DeepLearning",
+      "AI",
+      "データサイエンス"
+    ]
+  },
+  {
+    "id": "qiita-f71d98bc1220331c6c9a",
+    "title": "学習率を500倍にすると、事前学習が0.250から動かなくなった",
+    "url": "https://qiita.com/loplop/items/f71d98bc1220331c6c9a",
+    "content": "# 1. はじめに\n\n今回は、BERTの全体調整で本体の学習率を大きくしすぎたときの壊れ方を測った話です。\n\n通常の学習率では、正解率は0.906まで上がりました。\n\n500倍の学習率では、全10エポックを通して0.250のままでした。4択のでたらめと同じ数字です。\n\n# 2. 実験の設定\n\n使ったモデルは、izumi-lab/bert-small-japaneseです。\n\n課題は、文を天気・料理",
+    "author": "loplop",
+    "publishedAt": "2026-12-18T01:11:29.000Z",
+    "fetchedAt": "2026-12-18T11:56:02.653Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "機械学習",
+      "自然言語処理",
+      "Python",
+      "bert",
+      "ファインチューニング"
+    ]
+  },
+  {
+    "id": "qiita-c56412efecf36bc20371",
+    "title": "VLAとは:自律度96.4%でも「ロボット版GPT」にまだ届かない4つの壁",
+    "url": "https://qiita.com/Yushi88/items/c56412efecf36bc20371",
+    "content": "**VLA** (Vision-Language-Action、視覚・言語・行動モデル)は、カメラ映像と「カップを取って」のような指示文を受け取り、ロボットの動かし方を直接出力するAIだ。人が動作を一つずつルールで書く代わりに、モデルに任せる。フィジカルAI(物理世界で動くAI)の「脳」にあたる。\n\n米国の倉庫では、このVLAが実際の注文を1シフト通して梱包し、自律度96.4%を記録した。一方、ロ",
+    "author": "Yushi88",
+    "publishedAt": "2026-12-17T23:15:38.000Z",
+    "fetchedAt": "2026-12-18T11:56:02.653Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "最新テック活用事例",
+      "AI",
+      "機械学習",
+      "VLA",
+      "Robotics"
+    ]
+  },
+  {
+    "id": "qiita-f96568ff23be1db01780",
+    "title": "NumPyだけでニューラルネットワークを実装してみた｜誤差逆伝播を手書きしてテスト精度98.0%",
+    "url": "https://qiita.com/sato_engineer/items/f96568ff23be1db01780",
+    "content": "PyTorchやTensorFlowを使えば数行で書けるニューラルネットワークですが、「中身で何が起きているか」はライブラリが隠してしまいます。\n\nそこで、NumPyだけを使って、誤差逆伝播（バックプロパゲーション）まで手書きで実装してみました。題材は、三日月形に分布する2クラスの分類です。直線では分けられない形なので、隠れ層がちゃんと仕事をしているかが見えます。\n\n結果はこうなりました。\n\n``",
+    "author": "sato_engineer",
+    "publishedAt": "2026-12-17T22:43:39.000Z",
+    "fetchedAt": "2026-12-18T11:56:02.653Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "Python",
+      "numpy",
+      "機械学習",
+      "ニューラルネットワーク",
+      "初心者"
+    ]
+  },
+  {
+    "id": "qiita-5f1fbd048b1eb0805905",
+    "title": "Kaggle Playground に7回出て、深い木から浅い木に変わった話（S6E3〜S6E11）",
+    "url": "https://qiita.com/takayuki_0127/items/5f1fbd048b1eb0805905",
+    "content": "2026年3月から11月まで、Kaggle の月例コンペ Playground Series に7回出ました。最初の回は深い GBDT 3種のスタッキングで、1221位 / 4142チームでした。11月の回では、浅い木・値ごとのターゲットエンコード・ロジスティック回帰を組み合わせる形に変わっていました。\n\nこの記事では、各回でやったことを提出履歴とノートのコードから拾い直して並べます。詳しく書いた",
+    "author": "takayuki_0127",
+    "publishedAt": "2026-12-18T05:31:03.000Z",
+    "fetchedAt": "2026-12-18T11:56:02.653Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "Kaggle",
+      "機械学習",
+      "lightgbm",
+      "Python",
+      "振り返り"
+    ]
+  },
+  {
+    "id": "qiita-4961c8008fcfaa603df3",
+    "title": "Kaggleの不正利用予測で、木を「浅く」したらスコアが上がった話（Playground S6E11）",
+    "url": "https://qiita.com/takayuki_0127/items/4961c8008fcfaa603df3",
+    "content": "Kaggle の Playground S6E11「クレジットカード不正利用の予測」で、CV（手元での検証）を 0.94717 から 0.95089 まで上げました。一番効いたのは、決定木を浅くすることでした。最終順位は1270位 / 3768チームです。\n\nこの記事では、効いた施策と効かなかった施策を、数字つきで順番に書きます。\n\n## コンペの概要\n\n- お題：クレジットカードの取引が不正かど",
+    "author": "takayuki_0127",
+    "publishedAt": "2026-12-18T05:28:56.000Z",
+    "fetchedAt": "2026-12-18T11:56:02.653Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "Kaggle",
+      "機械学習",
+      "lightgbm",
+      "Python",
+      "不正検知"
+    ]
+  },
+  {
+    "id": "qiita-e5b18eb8eb4df488b6d3",
+    "title": "全データで再学習したら伸びた：Kaggle Playground S6E10 の21回の提出",
+    "url": "https://qiita.com/takayuki_0127/items/e5b18eb8eb4df488b6d3",
+    "content": "Kaggle の Playground S6E10 では、21回提出しました。終盤に効いたのは、全データでの再学習（refit）でした。元データの追加は、逆にスコアを下げました。最終順位は1298位 / 3734チームです。\n\nこの記事では、提出ごとに付けたメモをもとに、ベースラインから最終提出までを順に書きます。\n\n## コンペの概要\n\n- お題：航空会社の利用者が満足したかどうかを当てる\n- ",
+    "author": "takayuki_0127",
+    "publishedAt": "2026-12-18T05:27:19.000Z",
+    "fetchedAt": "2026-12-18T11:56:02.653Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "Kaggle",
+      "機械学習",
+      "lightgbm",
+      "catboost",
+      "Python"
+    ]
+  },
+  {
+    "id": "qiita-3b3ff225fdeb882affcc",
+    "title": "生成ルールを特徴量にして、3段スタッキングを組んだ（Kaggle Playground S6E4）",
+    "url": "https://qiita.com/takayuki_0127/items/3b3ff225fdeb882affcc",
+    "content": "Kaggle の Playground S6E4 では、データの生成ルールに沿った特徴量を作り、3段のスタッキングと、最後にクラスごとのバイアス探索を組み合わせました。最終的な Private スコアは 0.97587、順位は790位 / 4315チームです。\n\nこの記事では、147回の提出がどう流れたかと、最終形のノートの組み方を順に書きます。\n\n## コンペの概要\n\n- お題：灌漑の必要度（I",
+    "author": "takayuki_0127",
+    "publishedAt": "2026-12-18T05:26:25.000Z",
+    "fetchedAt": "2026-12-18T11:56:02.653Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "Kaggle",
+      "機械学習",
+      "lightgbm",
+      "Python",
+      "データ分析"
+    ]
+  },
+  {
+    "id": "qiita-0ce503f5bb5fcd2e6cbd",
+    "title": "データで見る Kaggle Expert/Master/GM",
+    "url": "https://qiita.com/Isaka-code/items/0ce503f5bb5fcd2e6cbd",
+    "content": "## 1. この記事の歩き方\n\nKagglerとしてデータ分析を生業にしていますが、Kaggler自身のデータセットを分析したことがないことに気がつきました。\n\n本記事では、Kaggle のコンペで Expert、Master、GM になるまでに、どれくらいの期間や参加数が要るのかを、Meta Kaggle のデータで調べました。\n（コンペティション以外のTierについては本記事のスコープ外として",
+    "author": "Isaka-code",
+    "publishedAt": "2026-12-18T04:43:23.000Z",
+    "fetchedAt": "2026-12-18T11:56:02.653Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "Kaggle",
+      "データ分析",
+      "Python",
+      "統計学",
+      "機械学習"
+    ]
+  },
+  {
+    "id": "qiita-f0d0194ef8a2ab554661",
+    "title": "【第085回】PageSpeed Insights 99点を叩き出せ！WebP軽量化・P2P動的遅延ロード・インラインクリティカルCSSによる極限高速化",
+    "url": "https://qiita.com/Waipe/items/f0d0194ef8a2ab554661",
+    "content": "こんにちは！2ちゃんねる互換掲示板システム「 **つゔぁいちゃんねる（2ch.biz）** 」の開発録、第85回です。\n\n前回（第084回）は、熱狂的な人間の書き込みを「投稿が速すぎます」エラーで弾かないPoWスマート待機と、Web Crypto APIによるトリップ事前プレビュー＆コテハン自動補完システムを構築しました。\n\n第085回となる今回は、Googleの検索ランキング（SEO）とユーザー",
+    "author": "Waipe",
+    "publishedAt": "2026-12-18T11:13:55.000Z",
+    "fetchedAt": "2026-12-18T11:56:02.161Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "掲示板",
+      "スレッドフロート",
+      "AI",
+      "バイブコーディング",
+      "チャットボット"
+    ]
+  },
+  {
+    "id": "qiita-57b07b4bfc569e727aaf",
+    "title": "AIに何をやってほしいかで選ぶ、Copilot Studioの機能まとめ",
+    "url": "https://qiita.com/YukiSaku_2FC/items/57b07b4bfc569e727aaf",
+    "content": "## はじめに\n私は普段デザイナーとして働いていて、最近はCopilot StudioでAIエージェントを作ることに挑戦しています。\nこの記事はシリーズの16本目で、デザイナー畑の方でこれからAIを触ってみようとしている方に向けて書いています。\n\n:::note info\n**このシリーズで目指していること**\n今私は、AIを自分の業務のパートナーとして、苦手な部分を補ってくれるように育てています",
+    "author": "YukiSaku_2FC",
+    "publishedAt": "2026-12-18T10:47:29.000Z",
+    "fetchedAt": "2026-12-18T11:56:02.161Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "CopilotStudio",
+      "AI",
+      "ノーコード",
+      "Teams",
+      "初心者"
+    ]
+  },
+  {
+    "id": "qiita-daec087564e9772f30f3",
+    "title": "Kling 4.5 Preview とは？料金・480p下書き節約術と未対応機能の使い分け",
+    "url": "https://qiita.com/mamadouhurbourg/items/daec087564e9772f30f3",
+    "content": "![Kling 4.5 Preview 480p下書きから1080p昇格とコスト比較のカバー画像](https://r3.zeiki.site/blog-distribute/qiita/qiita-kling-4-5-preview-guide/22e5cd55a18b7773f162e03bf4d35d98.png)\n\n[Kling 4.5 Preview API](https://beata",
+    "author": "mamadouhurbourg",
+    "publishedAt": "2026-12-18T10:03:31.000Z",
+    "fetchedAt": "2026-12-18T11:56:02.161Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "AI",
+      "動画生成",
+      "Kling",
+      "Python",
+      "API"
+    ]
+  },
+  {
+    "id": "qiita-6128046fd358506a639f",
+    "title": "AIの「全件確認しました」を範囲なしで止まらせない：Claude Code の Stop フックで、何件中何件かを書かせる",
+    "url": "https://qiita.com/ai_jikogakari/items/6128046fd358506a639f",
+    "content": "AIに「全件確認して」と頼むと、「全件確認しました。問題ありません」とだけ返って止まることがあります。何件中何件を、どこからどこまで見たのかが書かれていないので、読み手は本当に全件見たのか判断できません。\n\nCLAUDE.md に「全件と言うなら範囲を書く」と書くだけでは足りないと考えて、Claude が止まろうとする瞬間に機械で確かめるフックを作りました。標準ライブラリだけの Python です",
+    "author": "ai_jikogakari",
+    "publishedAt": "2026-12-18T09:57:37.000Z",
+    "fetchedAt": "2026-12-18T11:56:02.161Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "ClaudeCode",
+      "Python",
+      "hooks",
+      "AI",
+      "自動化"
+    ]
+  },
+  {
+    "id": "qiita-6a1593698bab377e1983",
+    "title": "テキストや画像から短い動画を作るAI制作ワークフロー",
+    "url": "https://qiita.com/huangcftt/items/6a1593698bab377e1983",
+    "content": "## はじめに\n\nテキストのアイデアや手元の画像から短い動画を作るとき、モデル選びや素材の準備に時間がかかることがあります。この記事では、複数の生成機能を一つの制作フローにまとめた\n<a href=\"https://evergenai.app/\n\">Evergen AI</a>\n\nを使って、どのように作業を整理できるかを紹介します。\n\n## できること\n\nEvergen AIは、テキストから動画、",
+    "author": "huangcftt",
+    "publishedAt": "2026-12-18T09:19:38.000Z",
+    "fetchedAt": "2026-12-18T11:56:02.161Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "AI",
+      "動画生成",
+      "画像生成",
+      "クリエイティブ"
+    ]
+  },
+  {
+    "id": "zenn-714035",
+    "title": "マイクロマウス向けに配布された薄型ステッピングモーターを使いこなすには",
+    "url": "https://zenn.dev/rising_sun/articles/micromouse-pkp242d23a2",
+    "content": "5915文字",
+    "author": "Rising Sun",
+    "publishedAt": "2026-12-18T11:45:52.900Z",
+    "fetchedAt": "2026-12-18T11:56:01.302Z",
+    "source": "Zenn",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "zenn-715605",
+    "title": "「家賃は上がらない」をどう設計して確かめたか：2つの統計の差を、経年と新しい契約の2つに分けて考える",
+    "url": "https://zenn.dev/takayuki0127/articles/ee85cd099a558a",
+    "content": "3266文字",
+    "author": "takayuki matsuura",
+    "publishedAt": "2026-12-18T11:45:12.399Z",
+    "fetchedAt": "2026-12-18T11:56:01.302Z",
+    "source": "Zenn",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "zenn-715619",
+    "title": "クリックポストPDFをブラウザ完結・ベクター画質で4面混排するツールを作った",
+    "url": "https://zenn.dev/tw_webtools/articles/0b9c7838863ccc",
+    "content": "1784文字",
+    "author": "T.W.｜個人開発",
+    "publishedAt": "2026-12-18T11:44:00.353Z",
+    "fetchedAt": "2026-12-18T11:56:01.302Z",
+    "source": "Zenn",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "zenn-715514",
+    "title": "Cloudflare Workers で、VPC も API キーもなしに内部 API を閉じる",
+    "url": "https://zenn.dev/yasuakiomokawa/articles/d0054769f4f69d",
+    "content": "6760文字",
+    "author": "Yasuaki Omokawa",
+    "publishedAt": "2026-12-18T11:38:19.657Z",
+    "fetchedAt": "2026-12-18T11:56:01.302Z",
+    "source": "Zenn",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "zenn-715601",
+    "title": "マルチエージェント創作基盤の設計①　認知負荷を下げ、作品の質を高めるための週次レビュー",
+    "url": "https://zenn.dev/kurotoppo/articles/11366372f24f6c",
+    "content": "5327文字",
+    "author": "Toppo",
+    "publishedAt": "2026-12-18T11:34:12.539Z",
+    "fetchedAt": "2026-12-18T11:56:01.302Z",
+    "source": "Zenn",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "zenn-714109",
+    "title": "定期タスクはチャットと使えるツールが違う。2段に分けてGoogleドライブで受け渡した",
+    "url": "https://zenn.dev/kamezooo/articles/scheduled-task-two-stage",
+    "content": "2469文字",
+    "author": "かめぞー",
+    "publishedAt": "2026-12-18T11:33:33.317Z",
+    "fetchedAt": "2026-12-18T11:56:01.302Z",
+    "source": "Zenn",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "zenn-715606",
+    "title": "Raspberry Pi Pico 2 とにおいセンサーで事務所の気になるにおいを計測してみた",
+    "url": "https://zenn.dev/curicle/articles/8c71a945e6c010",
+    "content": "19117文字",
+    "author": "Curious Vehicle",
+    "publishedAt": "2026-12-18T11:28:43.159Z",
+    "fetchedAt": "2026-12-18T11:56:01.302Z",
+    "source": "Zenn",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "zenn-715602",
+    "title": "Terraformってすごいの？AWS初心者がEC2を作成構築して気づいた3つのこと",
+    "url": "https://zenn.dev/nictechcloud/articles/6e33d9d078242d",
+    "content": "8320文字",
+    "author": "NicTechCloud",
+    "publishedAt": "2026-12-18T11:28:01.702Z",
+    "fetchedAt": "2026-12-18T11:56:01.302Z",
+    "source": "Zenn",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "zenn-570149",
+    "title": "[STD] 業務フローに居座るSEの手作業、xシステムをなくす",
+    "url": "https://zenn.dev/tsukimi_soba/articles/std-no-x-system",
+    "content": "2679文字",
+    "author": "つきみ",
+    "publishedAt": "2026-12-18T11:27:54.831Z",
+    "fetchedAt": "2026-12-18T11:56:01.302Z",
+    "source": "Zenn",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "zenn-709932",
+    "title": "Wi-Fiのセキュリティ ― 「鍵の世代」と、気休めの対策",
+    "url": "https://zenn.dev/migimi_notes/articles/46a16e13aa5ccb",
+    "content": "1832文字",
+    "author": "みぎみ",
+    "publishedAt": "2026-12-18T11:26:56.068Z",
+    "fetchedAt": "2026-12-18T11:56:01.302Z",
+    "source": "Zenn",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
     "id": "note-nce4476d25f26",
     "title": "AIを使いこなせない6つの原因と対処法！初心者向けのコツや注意点も解説",
     "url": "https://note.com/hiro_seki/n/nce4476d25f26",
@@ -12,168 +742,12 @@
     "tags": []
   },
   {
-    "id": "note-ned32d1200dad",
-    "title": "【初心者向け解説】Meta Muse AIとは？使い方・料金・できることを初心者向けに解説",
-    "url": "https://note.com/hiro_seki/n/ned32d1200dad",
-    "content": "こんにちは！ヒロです！Xで話題になっているMetaのAIエージェント「Muse AI」を見て、ChatGPTとの違いや、実際にどこまで作業を任せられるのか気になっていませんか。続きをみる",
-    "author": "hiro_seki",
-    "publishedAt": "2026-12-16T06:02:25.000Z",
-    "fetchedAt": "2026-12-18T04:45:43.195Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "note-n34e05bf4d361",
-    "title": "AIについていけない5つの原因とは？焦りを解消する考え方と具体的な対策を解説",
-    "url": "https://note.com/hiro_seki/n/n34e05bf4d361",
-    "content": "こんにちは！ヒロです！毎週のように新しいAIツールや機能が登場し、続きをみる",
-    "author": "hiro_seki",
-    "publishedAt": "2026-12-17T10:06:10.000Z",
-    "fetchedAt": "2026-12-18T04:45:43.195Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "note-n5ed48aa83a7b",
-    "title": "会社員がnoteで月1万円を目指す3ステップ",
-    "url": "https://note.com/monetize_tips/n/n5ed48aa83a7b",
-    "content": "毎日の満員電車に揺られながら、会社員としての給料だけで生活することに、小さな不安を感じていませんか。副業をしてみたいけれど、何から始めていいかわからない。そんなあなたへ。文章を書くことが特別なスキルではなくても、noteなら月1万円を目指す副業を始められます。特別な才能や有名人としての実績は必要ありません。会社員としての毎日の経験や、ちょっとした失敗談こそが、誰かにとって価値のある情報になります。",
-    "author": "monetize_tips",
-    "publishedAt": "2026-11-19T11:00:28.000Z",
-    "fetchedAt": "2026-12-18T04:45:42.469Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "note-n89a1c9a59e5f",
-    "title": "有料記事が売れない？無料から自然につなぐ導線の作り方",
-    "url": "https://note.com/monetize_tips/n/n89a1c9a59e5f",
-    "content": "はじめての有料記事を書いたのに、まったく売れなくて悩んでいませんか。無料記事は読まれるのに、その先でそっと閉じられてしまうのは、読み手を案内する道すべが足りないからかもしれません。せっかく書いたあなたの記事を、読者が迷わずに最後まで進める仕組みを一緒に作っていきましょう。この記事でわかること・無料から有料へスムーズに移動してもらうための3つのステップ・読者が「ここから先を読みたい」と思う瞬間の作り",
-    "author": "monetize_tips",
-    "publishedAt": "2026-11-20T11:00:34.000Z",
-    "fetchedAt": "2026-12-18T04:45:42.469Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "note-nc44998dab157",
-    "title": "note有料記事の値段、いくらにすべき？初心者の迷いを解決する決め方",
-    "url": "https://note.com/monetize_tips/n/nc44998dab157",
-    "content": "初めてnoteで有料記事を書いたとき、値段をいくらにするか本当に悩んだ経験はありませんか。高すぎると売れない気がするし、安すぎると自分の労報が報われないような気がして、下書きのまま何日も止まってしまう。私も最初は500円にするか100円にするかで、まる一日頭を抱えていました。でも、noteの値段の決め方には、ちゃんとした基準があるんです。感覚で決めて後から後悔する前に、読者も自分も納得できる価格設",
-    "author": "monetize_tips",
-    "publishedAt": "2026-11-21T11:00:28.000Z",
-    "fetchedAt": "2026-12-18T04:45:42.469Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "note-n03feb72ea435",
-    "title": "MiniMax H3の高速化が乱立してて結局どれ使えばいいの",
-    "url": "https://note.com/yuki_ii/n/n03feb72ea435",
-    "content": "MiniMax H3が盛り上がっているのは嬉しいことだけど、高速化の方法がありすぎん？続きをみる",
-    "author": "Yuki",
-    "publishedAt": "2026-09-11T23:44:49.000Z",
-    "fetchedAt": "2026-12-18T04:45:41.924Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "note-n95aada32b161",
-    "title": "ComfyUI Qwen-Image2.1 ControlNetや複数画像参照で生成画像を思いどおりに",
-    "url": "https://note.com/yuki_ii/n/n95aada32b161",
-    "content": "久しぶりに画像生成もやってみてます。今回は、やや肌色多めなので閲覧にはご注意ください。続きをみる",
-    "author": "Yuki",
-    "publishedAt": "2026-10-11T14:55:02.000Z",
-    "fetchedAt": "2026-12-18T04:45:41.924Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "note-n27b68e18ce25",
-    "title": "Qwen-Image2.1 ControlNet 参照画像の同一性を維持してDepthで書き換えられる",
-    "url": "https://note.com/yuki_ii/n/n27b68e18ce25",
-    "content": "前回もQwen-Image2.1のControlNetをやってみましたが、使いやすそうなカスタムノードがあったので、今回はそれをやってみます。続きをみる",
-    "author": "Yuki",
-    "publishedAt": "2026-10-31T08:59:00.000Z",
-    "fetchedAt": "2026-12-18T04:45:41.924Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "note-n1f69f3101665",
-    "title": "PhotoCraft を試してみよう！ Adobe の Photoshop に代わる オープンソース の無料アプリ 【画像編集ソフト】",
-    "url": "https://note.com/ai_image_journey/n/n1f69f3101665",
-    "content": "はじめにこんにちは、きまま / Easygoing です。続きをみる",
-    "author": "きまま / Easygoi...",
-    "publishedAt": "2026-11-06T23:37:35.000Z",
-    "fetchedAt": "2026-12-18T04:45:41.305Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "note-n3e6ab059bd70",
-    "title": "ローカル高速画像編集！ HiDream-O1-Image_clear_v2 を試してみよう！ 【画像生成AI】",
-    "url": "https://note.com/ai_image_journey/n/n3e6ab059bd70",
-    "content": "はじめにこんにちは、きまま / Easygoing です。続きをみる",
-    "author": "きまま / Easygoi...",
-    "publishedAt": "2026-11-21T08:08:56.000Z",
-    "fetchedAt": "2026-12-18T04:45:41.305Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "note-nf1c5b870a0ab",
-    "title": "MOSS-Image-8steps_clear を公開！ 肌色を明るく描写する高速なアニメ向きモデル 【画像生成 AI】",
-    "url": "https://note.com/ai_image_journey/n/nf1c5b870a0ab",
-    "content": "はじめにこんにちは、きまま / Easygoing です。続きをみる",
-    "author": "きまま / Easygoi...",
-    "publishedAt": "2026-12-04T08:05:14.000Z",
-    "fetchedAt": "2026-12-18T04:45:41.305Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
     "id": "note-n06bb6c0d9bcd",
     "title": "アプリは“生成AI”で誰でも作れるようになった。違いは「やるかやらないか」と「作る前に何を決めたか」― 家づくりにたとえて考える、暮らし・間取り図・戸締まり",
     "url": "https://note.com/yaoyoroztech/n/n06bb6c0d9bcd",
     "content": "こんにちは！YaroTechです。昨日は、人が作ってくれた道具を、使う前に読んで確かめる側に回りました。読みながら考えていたのは、その道具のことよりも、「自分が作るとき、何をおさえておくか」でした。続きをみる",
     "author": "YaroTech",
     "publishedAt": "2026-12-15T00:00:33.000Z",
-    "fetchedAt": "2026-12-18T04:45:40.768Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "note-ndda8ee181e50",
-    "title": "Godot＋VRM・VOICEVOX・Whisperをどうつなぐか ― ノートPCでアバターと声で話す仕組みを、試す前に「司令塔と5つの差し込み口」で組み立てた",
-    "url": "https://note.com/yaoyoroztech/n/ndda8ee181e50",
-    "content": "こんにちは！YaroTechです。6月に、ノートPCの中だけで、AIと声で話す仕組みを作りました。話し終えてからAIが話し出すまで、1.27秒。そのときに残ったのが、「アバターをどう付けるか」でした。続きをみる",
-    "author": "YaroTech",
-    "publishedAt": "2026-12-16T08:25:15.000Z",
-    "fetchedAt": "2026-12-18T04:45:40.768Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "note-nf0a0f58d20bc",
-    "title": "間接的プロンプトインジェクションとは ― AIが読んだページやメールに「指示」が紛れ込む。チャット・デスクトップアプリ・AIブラウザ・ローカルLLMで、気をつける所はどう違うか",
-    "url": "https://note.com/yaoyoroztech/n/nf0a0f58d20bc",
-    "content": "こんにちは！YaroTechです。生成AIに、メールやフォルダやWebをつないで仕事を頼むことが増えました。便利になったぶん、「AIが読んだものの中に、だれかの指示が紛れていたらどうなるのか」が気になっていました。これを、間接的プロンプトインジェクションと呼びます。続きをみる",
-    "author": "YaroTech",
-    "publishedAt": "2026-12-17T09:28:03.000Z",
     "fetchedAt": "2026-12-18T04:45:40.768Z",
     "source": "note",
     "category": "Tech Article",
@@ -216,42 +790,6 @@
     "tags": []
   },
   {
-    "id": "note-n57a37776dffa",
-    "title": "花畑で再会したくまさんと、GPSより先に信じる力の話",
-    "url": "https://note.com/kuzukumasan9/n/n57a37776dffa",
-    "content": "一枚のイラストから、始まった。木々の隙間から光が差し込む森を抜けた先に、白い花でいっぱいの原っぱが広がっている。小さなくまが、大きなくまに向かって小さな手を伸ばしている。「やっと会えたね」——短いその言葉に、二匹のあいだにあった時間の分だけの重みが乗っていた。                          \nやっと会えたね🙌 pic.twitter.com/9sXAH757f4— クズなくま",
-    "author": "クズなくまさん",
-    "publishedAt": "2026-07-01T21:59:53.000Z",
-    "fetchedAt": "2026-12-18T04:45:39.881Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "note-n71dc734557b6",
-    "title": "最後に、理由もなく飛び込んだのはいつだった？",
-    "url": "https://note.com/kuzukumasan9/n/n71dc734557b6",
-    "content": "「満タンまで待てない……」そうつぶやいた主に、くまさんはすぐ食いついた。大きなくまがホースを構え、小さなくまが待ちきれない顔で水を見つめている一枚。もくもくの入道雲が空を占領し、遠くには飛行機雲が一本、まっすぐ伸びていく。絶好の水遊び日和だった。ふたりの視線は、自然とあの水しぶきに吸い寄せられていった。                          \n満タンまで待てない… pic.twitte",
-    "author": "クズなくまさん",
-    "publishedAt": "2026-07-09T10:07:22.000Z",
-    "fetchedAt": "2026-12-18T04:45:39.881Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "note-neb075fbfe340",
-    "title": "はじめまして、クズなくまさんです！",
-    "url": "https://note.com/kuzukumasan9/n/neb075fbfe340",
-    "content": "はじめましてこのくまさんの名前は「クズなくまさん」です！続きをみる",
-    "author": "クズなくまさん",
-    "publishedAt": "2026-10-04T09:54:04.000Z",
-    "fetchedAt": "2026-12-18T04:45:39.881Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
     "id": "qiita-1339cff24e65ec96605d",
     "title": "マルチエージェントが止まったら引き継ぐ — gougiを公開しました",
     "url": "https://qiita.com/kokyrt/items/1339cff24e65ec96605d",
@@ -266,24 +804,6 @@
       "AI",
       "LLM",
       "OSS"
-    ]
-  },
-  {
-    "id": "qiita-85264d16b1f6c177547d",
-    "title": "MolmoWeb2を読みました：2Bから27Bまで完全公開のWebエージェントは、実サイトでの強化学習で何が変わるのか",
-    "url": "https://qiita.com/nebourocket/items/85264d16b1f6c177547d",
-    "content": "※PR：本記事にはAmazonアソシエイトリンクが含まれます。\n\nこんにちは。今回は、ブラウザを直接操作してオンラインの作業を進める「Webエージェント」について、かなり読み応えのある論文を読んだので、私なりに整理してみたいと思います。\n\n対象は、Peter Sushkoさん、Guang Yangさん、Mingqian Zhengさん、Shakti Senthilさん、Zixian Maさん、Ha",
-    "author": "nebourocket",
-    "publishedAt": "2026-12-18T03:25:24.000Z",
-    "fetchedAt": "2026-12-18T04:45:39.523Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "機械学習",
-      "LLM",
-      "AIエージェント",
-      "強化学習",
-      "マルチモーダル"
     ]
   },
   {
@@ -339,24 +859,6 @@
     ]
   },
   {
-    "id": "qiita-4415cf1c56019ee5d987",
-    "title": "ハイパーパラメータチューニングとは？基礎から応用までわかりやすく解説",
-    "url": "https://qiita.com/mrmrmr/items/4415cf1c56019ee5d987",
-    "content": "\n## ハイパーパラメータチューニングとは\n\nモデルの性能を最大化するための重要な設定値を最適化するプロセス。機械学習やディープラーニングを学ぶ際に、非常に重要な概念です。\n\n### 基本的な定義\n\nハイパーパラメータチューニング（Hyperparameter Tuning）は、学習率、正則化強度、ツリー深度など、学習前に設定すべきパラメータを最適化するプロセスです。グリッドサーチやベイズ最適化が",
-    "author": "mrmrmr",
-    "publishedAt": "2026-12-17T15:59:49.000Z",
-    "fetchedAt": "2026-12-18T04:45:37.756Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "G検定",
-      "機械学習",
-      "DeepLearning",
-      "AI",
-      "データサイエンス"
-    ]
-  },
-  {
     "id": "qiita-8cd8b3db511bb9009478",
     "title": "評価の入力を学習用データのS3の版で固定する - 14時間の抽出をやめ、本番学習を止めずにモデルを評価する",
     "url": "https://qiita.com/zucky-quest/items/8cd8b3db511bb9009478",
@@ -372,60 +874,6 @@
       "MLOps",
       "機械学習",
       "Python"
-    ]
-  },
-  {
-    "id": "qiita-f71d98bc1220331c6c9a",
-    "title": "学習率を500倍にすると、事前学習が0.250から動かなくなった",
-    "url": "https://qiita.com/loplop/items/f71d98bc1220331c6c9a",
-    "content": "# 1. はじめに\n\n今回は、BERTの全体調整で本体の学習率を大きくしすぎたときの壊れ方を測った話です。\n\n通常の学習率では、正解率は0.906まで上がりました。\n\n500倍の学習率では、全10エポックを通して0.250のままでした。4択のでたらめと同じ数字です。\n\n# 2. 実験の設定\n\n使ったモデルは、izumi-lab/bert-small-japaneseです。\n\n課題は、文を天気・料理",
-    "author": "loplop",
-    "publishedAt": "2026-12-18T01:11:29.000Z",
-    "fetchedAt": "2026-12-18T04:45:37.756Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "機械学習",
-      "自然言語処理",
-      "Python",
-      "bert",
-      "ファインチューニング"
-    ]
-  },
-  {
-    "id": "qiita-c56412efecf36bc20371",
-    "title": "VLAとは:自律度96.4%でも「ロボット版GPT」にまだ届かない4つの壁",
-    "url": "https://qiita.com/Yushi88/items/c56412efecf36bc20371",
-    "content": "**VLA** (Vision-Language-Action、視覚・言語・行動モデル)は、カメラ映像と「カップを取って」のような指示文を受け取り、ロボットの動かし方を直接出力するAIだ。人が動作を一つずつルールで書く代わりに、モデルに任せる。フィジカルAI(物理世界で動くAI)の「脳」にあたる。\n\n米国の倉庫では、このVLAが実際の注文を1シフト通して梱包し、自律度96.4%を記録した。一方、ロ",
-    "author": "Yushi88",
-    "publishedAt": "2026-12-17T23:15:38.000Z",
-    "fetchedAt": "2026-12-18T04:45:37.756Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "最新テック活用事例",
-      "AI",
-      "機械学習",
-      "VLA",
-      "Robotics"
-    ]
-  },
-  {
-    "id": "qiita-f96568ff23be1db01780",
-    "title": "NumPyだけでニューラルネットワークを実装してみた｜誤差逆伝播を手書きしてテスト精度98.0%",
-    "url": "https://qiita.com/sato_engineer/items/f96568ff23be1db01780",
-    "content": "PyTorchやTensorFlowを使えば数行で書けるニューラルネットワークですが、「中身で何が起きているか」はライブラリが隠してしまいます。\n\nそこで、NumPyだけを使って、誤差逆伝播（バックプロパゲーション）まで手書きで実装してみました。題材は、三日月形に分布する2クラスの分類です。直線では分けられない形なので、隠れ層がちゃんと仕事をしているかが見えます。\n\n結果はこうなりました。\n\n``",
-    "author": "sato_engineer",
-    "publishedAt": "2026-12-17T22:43:39.000Z",
-    "fetchedAt": "2026-12-18T04:45:37.756Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "Python",
-      "numpy",
-      "機械学習",
-      "ニューラルネットワーク",
-      "初心者"
     ]
   },
   {
