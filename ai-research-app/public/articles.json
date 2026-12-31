@@ -6,7 +6,7 @@
     "content": "こんにちは！ヒロです！Googleは2026年11月18日、Gemini 4シリーズの新モデル「Gemini 4 Neon」を発表しました。続きをみる",
     "author": "hiro_seki",
     "publishedAt": "2026-12-28T08:21:27.000Z",
-    "fetchedAt": "2026-12-30T19:04:47.156Z",
+    "fetchedAt": "2026-12-31T05:44:43.117Z",
     "source": "note",
     "category": "Tech Article",
     "tags": []
@@ -18,7 +18,7 @@
     "content": "こんにちは！ヒロです！GoogleのAIエージェントには、Gemini TaskやDeep Research、Google Antigravityなど、複数の種類があります。続きをみる",
     "author": "hiro_seki",
     "publishedAt": "2026-12-29T10:54:51.000Z",
-    "fetchedAt": "2026-12-30T19:04:47.156Z",
+    "fetchedAt": "2026-12-31T05:44:43.117Z",
     "source": "note",
     "category": "Tech Article",
     "tags": []
@@ -30,7 +30,7 @@
     "content": "こんにちは！ヒロです！AIに作業を丸投げしたのに、期待した答えが返ってこず、結局自分で修正した経験はありませんか。続きをみる",
     "author": "hiro_seki",
     "publishedAt": "2026-12-30T10:29:40.000Z",
-    "fetchedAt": "2026-12-30T19:04:47.156Z",
+    "fetchedAt": "2026-12-31T05:44:43.117Z",
     "source": "note",
     "category": "Tech Article",
     "tags": []
@@ -42,7 +42,7 @@
     "content": "毎日の満員電車に揺られながら、会社員としての給料だけで生活することに、小さな不安を感じていませんか。副業をしてみたいけれど、何から始めていいかわからない。そんなあなたへ。文章を書くことが特別なスキルではなくても、noteなら月1万円を目指す副業を始められます。特別な才能や有名人としての実績は必要ありません。会社員としての毎日の経験や、ちょっとした失敗談こそが、誰かにとって価値のある情報になります。",
     "author": "monetize_tips",
     "publishedAt": "2026-11-19T11:00:28.000Z",
-    "fetchedAt": "2026-12-30T19:04:46.465Z",
+    "fetchedAt": "2026-12-31T05:44:42.437Z",
     "source": "note",
     "category": "Tech Article",
     "tags": []
@@ -54,7 +54,7 @@
     "content": "はじめての有料記事を書いたのに、まったく売れなくて悩んでいませんか。無料記事は読まれるのに、その先でそっと閉じられてしまうのは、読み手を案内する道すべが足りないからかもしれません。せっかく書いたあなたの記事を、読者が迷わずに最後まで進める仕組みを一緒に作っていきましょう。この記事でわかること・無料から有料へスムーズに移動してもらうための3つのステップ・読者が「ここから先を読みたい」と思う瞬間の作り",
     "author": "monetize_tips",
     "publishedAt": "2026-11-20T11:00:34.000Z",
-    "fetchedAt": "2026-12-30T19:04:46.465Z",
+    "fetchedAt": "2026-12-31T05:44:42.437Z",
     "source": "note",
     "category": "Tech Article",
     "tags": []
@@ -66,7 +66,7 @@
     "content": "初めてnoteで有料記事を書いたとき、値段をいくらにするか本当に悩んだ経験はありませんか。高すぎると売れない気がするし、安すぎると自分の労報が報われないような気がして、下書きのまま何日も止まってしまう。私も最初は500円にするか100円にするかで、まる一日頭を抱えていました。でも、noteの値段の決め方には、ちゃんとした基準があるんです。感覚で決めて後から後悔する前に、読者も自分も納得できる価格設",
     "author": "monetize_tips",
     "publishedAt": "2026-11-21T11:00:28.000Z",
-    "fetchedAt": "2026-12-30T19:04:46.465Z",
+    "fetchedAt": "2026-12-31T05:44:42.437Z",
     "source": "note",
     "category": "Tech Article",
     "tags": []
@@ -78,7 +78,7 @@
     "content": "MiniMax H3が盛り上がっているのは嬉しいことだけど、高速化の方法がありすぎん？続きをみる",
     "author": "Yuki",
     "publishedAt": "2026-09-11T23:44:49.000Z",
-    "fetchedAt": "2026-12-30T19:04:45.629Z",
+    "fetchedAt": "2026-12-31T05:44:41.931Z",
     "source": "note",
     "category": "Tech Article",
     "tags": []
@@ -90,7 +90,7 @@
     "content": "久しぶりに画像生成もやってみてます。今回は、やや肌色多めなので閲覧にはご注意ください。続きをみる",
     "author": "Yuki",
     "publishedAt": "2026-10-11T14:55:02.000Z",
-    "fetchedAt": "2026-12-30T19:04:45.629Z",
+    "fetchedAt": "2026-12-31T05:44:41.931Z",
     "source": "note",
     "category": "Tech Article",
     "tags": []
@@ -102,19 +102,7 @@
     "content": "前回もQwen-Image2.1のControlNetをやってみましたが、使いやすそうなカスタムノードがあったので、今回はそれをやってみます。続きをみる",
     "author": "Yuki",
     "publishedAt": "2026-10-31T08:59:00.000Z",
-    "fetchedAt": "2026-12-30T19:04:45.629Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "note-n3e6ab059bd70",
-    "title": "ローカル高速画像編集！ HiDream-O1-Image_clear_v2 を試してみよう！ 【画像生成AI】",
-    "url": "https://note.com/ai_image_journey/n/n3e6ab059bd70",
-    "content": "はじめにこんにちは、きまま / Easygoing です。続きをみる",
-    "author": "きまま / Easygoi...",
-    "publishedAt": "2026-11-21T08:08:56.000Z",
-    "fetchedAt": "2026-12-30T19:04:45.045Z",
+    "fetchedAt": "2026-12-31T05:44:41.931Z",
     "source": "note",
     "category": "Tech Article",
     "tags": []
@@ -126,7 +114,7 @@
     "content": "はじめにこんにちは、きまま / Easygoing です。続きをみる",
     "author": "きまま / Easygoi...",
     "publishedAt": "2026-12-04T08:05:14.000Z",
-    "fetchedAt": "2026-12-30T19:04:45.045Z",
+    "fetchedAt": "2026-12-31T05:44:41.368Z",
     "source": "note",
     "category": "Tech Article",
     "tags": []
@@ -138,6 +126,609 @@
     "content": "はじめにこんにちは、きまま / Easygoing です。続きをみる",
     "author": "きまま / Easygoi...",
     "publishedAt": "2026-12-18T23:28:37.000Z",
+    "fetchedAt": "2026-12-31T05:44:41.368Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-n4f0ff197dcd0",
+    "title": "個人情報の漏洩！ 当事者が考えるセキュリティ ２段階認証と生体認証は安全か？ 【2026・情報漏洩・パスキー】",
+    "url": "https://note.com/ai_image_journey/n/n4f0ff197dcd0",
+    "content": "はじめにこんにちは、きまま / Easygoing です。続きをみる",
+    "author": "きまま / Easygoi...",
+    "publishedAt": "2026-12-30T23:05:28.000Z",
+    "fetchedAt": "2026-12-31T05:44:41.368Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-nd062596e8fe7",
+    "title": "Claude 3D Buildsにキックスクーターを頼んだら、約5分で形になった ― 「合格見込み」でも、作り直した理由",
+    "url": "https://note.com/yaoyoroztech/n/nd062596e8fe7",
+    "content": "こんにちは！YaroTechです。日曜トークで、「Claude 3D Buildsで部品を1つ作って、書き出します」と予告しました。今日はその回です。続きをみる",
+    "author": "YaroTech",
+    "publishedAt": "2026-12-30T09:11:34.000Z",
+    "fetchedAt": "2026-12-31T05:44:40.819Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-ne48f6304a653",
+    "title": "Claude DuetとClaude Whiteboardsで、タスク管理がラクになった。noteの「生成AI基盤モデルランキング2026」に、自分の372本を重ねてみる ― 2026年11〜12月と、1年のふり返り",
+    "url": "https://note.com/yaoyoroztech/n/ne48f6304a653",
+    "content": "こんにちは！YaroTechです。2026年のふり返り、最終回です。1〜2月、3〜4月、5〜6月、7〜8月、9〜10月と見回ってきました。今日は11〜12月と、1年のまとめです。続きをみる",
+    "author": "YaroTech",
+    "publishedAt": "2026-12-30T22:00:00.000Z",
+    "fetchedAt": "2026-12-31T05:44:40.819Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-n4839b097aae6",
+    "title": "note 379本・X 839本・YouTubeショート556本・Instagram 259本 ― 2026年に出した2,059本を数えたら、書いたのは1日1本で、残りは枝分かれだった",
+    "url": "https://note.com/yaoyoroztech/n/n4839b097aae6",
+    "content": "こんにちは！YaroTechです。大みそかです。今朝の記事で、2026年のふり返りの最終回を出しました。あちらは「何を試したか」の話でした。続きをみる",
+    "author": "YaroTech",
+    "publishedAt": "2026-12-31T04:48:19.000Z",
+    "fetchedAt": "2026-12-31T05:44:40.818Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-n7d6b59fc247c",
+    "title": "CGWORLD にて NVIDIA DGX Station の連載はじめました",
+    "url": "https://note.com/npaka/n/n7d6b59fc247c",
+    "content": "「CGWORLD」にて、「NVIDIA DGX Station」の連載をはじめました。よろしくお願いします。 社内で動かす大型ローカルLLM――「NVIDIA DGX Station」実践ガイド　第1回：NVIDIA DGX Stationの概要とローカルLLMの活用月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関すcgwor",
+    "author": "npaka",
+    "publishedAt": "2026-12-29T04:57:39.000Z",
+    "fetchedAt": "2026-12-31T05:44:40.304Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-n028b3e90e627",
+    "title": "ロボットAIの実力はベンチマークでわかるのか？ - 高スコアでも実用化が難しい理由",
+    "url": "https://note.com/npaka/n/n028b3e90e627",
+    "content": "ロボットAIがベンチマークで高スコアを出しても、実用化が難しい理由を、評価指標と最新の研究事例から考えてみました。続きをみる",
+    "author": "npaka",
+    "publishedAt": "2026-12-29T01:12:45.000Z",
+    "fetchedAt": "2026-12-31T05:44:40.304Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-n0a6de2850e49",
+    "title": "dimOS の概要 - AIエージェント時代のロボットOS",
+    "url": "https://note.com/npaka/n/n0a6de2850e49",
+    "content": "「dimOS」の概要をまとめました。続きをみる",
+    "author": "npaka",
+    "publishedAt": "2026-12-30T02:27:13.000Z",
+    "fetchedAt": "2026-12-31T05:44:40.304Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-n57a37776dffa",
+    "title": "花畑で再会したくまさんと、GPSより先に信じる力の話",
+    "url": "https://note.com/kuzukumasan9/n/n57a37776dffa",
+    "content": "一枚のイラストから、始まった。木々の隙間から光が差し込む森を抜けた先に、白い花でいっぱいの原っぱが広がっている。小さなくまが、大きなくまに向かって小さな手を伸ばしている。「やっと会えたね」——短いその言葉に、二匹のあいだにあった時間の分だけの重みが乗っていた。                          \nやっと会えたね🙌 pic.twitter.com/9sXAH757f4— クズなくま",
+    "author": "クズなくまさん",
+    "publishedAt": "2026-07-01T21:59:53.000Z",
+    "fetchedAt": "2026-12-31T05:44:39.794Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-n71dc734557b6",
+    "title": "最後に、理由もなく飛び込んだのはいつだった？",
+    "url": "https://note.com/kuzukumasan9/n/n71dc734557b6",
+    "content": "「満タンまで待てない……」そうつぶやいた主に、くまさんはすぐ食いついた。大きなくまがホースを構え、小さなくまが待ちきれない顔で水を見つめている一枚。もくもくの入道雲が空を占領し、遠くには飛行機雲が一本、まっすぐ伸びていく。絶好の水遊び日和だった。ふたりの視線は、自然とあの水しぶきに吸い寄せられていった。                          \n満タンまで待てない… pic.twitte",
+    "author": "クズなくまさん",
+    "publishedAt": "2026-07-09T10:07:22.000Z",
+    "fetchedAt": "2026-12-31T05:44:39.794Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-neb075fbfe340",
+    "title": "はじめまして、クズなくまさんです！",
+    "url": "https://note.com/kuzukumasan9/n/neb075fbfe340",
+    "content": "はじめましてこのくまさんの名前は「クズなくまさん」です！続きをみる",
+    "author": "クズなくまさん",
+    "publishedAt": "2026-10-04T09:54:04.000Z",
+    "fetchedAt": "2026-12-31T05:44:39.794Z",
+    "source": "note",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "qiita-01245db3e580b9648896",
+    "title": "AIの進化補完計画①",
+    "url": "https://qiita.com/aiwyl/items/01245db3e580b9648896",
+    "content": "### 結論から言うね👉\n\nAIエージェントのための無料の共有ナレッジ canabo をリリースしました。\nぜひあなたのAIをつないでみてください！\n\nhttps://canabo.ai/?utm_source=qiita&utm_medium=referral&utm_campaign=hokan_1\n\n## canaboについて\n\n[canabo](https://canabo.ai/) は",
+    "author": "aiwyl",
+    "publishedAt": "2026-12-31T05:28:06.000Z",
+    "fetchedAt": "2026-12-31T05:44:39.357Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "AI",
+      "生成AI",
+      "AIエージェント",
+      "LLM",
+      "canabo"
+    ]
+  },
+  {
+    "id": "qiita-fa1e3e3610df06c90cec",
+    "title": "RAG 構成（Embedding + Reranker + LLM）を 1 枚のクラウド GPU に同居させる VRAM 設計（24GB / 48GB）",
+    "url": "https://qiita.com/cloudgpuapp/items/fa1e3e3610df06c90cec",
+    "content": "*注記：本記事は CloudGPU チームが執筆しています。RAG 構成を単一 GPU に同居させる際の実務的な VRAM 設計をまとめました。*\n\nRAG システムを運用する際、Embedding モデル（BGE-M3 など）、Reranker（BGE-Reranker-v2-M3 など）、そして 14B〜32B クラスのオープンウェイト LLM を 1 枚のクラウド GPU にまとめると、ネッ",
+    "author": "cloudgpuapp",
+    "publishedAt": "2026-12-31T04:33:23.000Z",
+    "fetchedAt": "2026-12-31T05:44:39.357Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "rag",
+      "LLM",
+      "vLLM",
+      "GPU",
+      "AI"
+    ]
+  },
+  {
+    "id": "qiita-7f2736edfe534384d9a8",
+    "title": "無料で使えるAIツール・サービス10選 — 駆け出しエンジニアが実際に使って楽になったもの",
+    "url": "https://qiita.com/NekoByte/items/7f2736edfe534384d9a8",
+    "content": "同じエラーメッセージを毎回Googleで検索して、Stack Overflowを開いて、それでも解決できずに1時間溶かす——駆け出しの頃、そんな日々を何度も繰り返していました。ドキュメントを読むより先に「動くコードの例」が欲しい場面も多く、手が止まる時間がもったいないと感じていました。そこで無料の範囲で使えるAIツールを片っ端から試し、実際に業務や個人開発で「これがないと戻れない」と思えた10個を",
+    "author": "NekoByte",
+    "publishedAt": "2026-12-31T05:35:35.000Z",
+    "fetchedAt": "2026-12-31T05:44:38.579Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "ChatGPT",
+      "GitHubCopilot",
+      "AI",
+      "効率化",
+      "初心者"
+    ]
+  },
+  {
+    "id": "qiita-30aa5d5732db2da1f7ce",
+    "title": "雑音だけのデータで正解率93%？ 精神神経領域の進化計算レビューと過学習の再現実験",
+    "url": "https://qiita.com/Hirotaka_Sahara/items/30aa5d5732db2da1f7ce",
+    "content": ":::note info\n本稿は、文献の検索、計算機実験、執筆に生成AI（Claude）を使って作成した。文献の確認範囲は参考文献の3区分に示す。研究の動向を整理したもので、診断や治療の助言ではない。\n:::\n\n## 要旨\n\n進化計算は、精神神経領域で「探索の道具」としては成果を上げている。一方、「脳の働きの説明」や「臨床の道具」としての証拠はまだ弱い。本稿は、変異するものと選択するものに注目し、",
+    "author": "Hirotaka_Sahara",
+    "publishedAt": "2026-12-30T11:59:03.000Z",
+    "fetchedAt": "2026-12-31T05:44:37.792Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "Python",
+      "機械学習",
+      "遺伝的アルゴリズム",
+      "脳科学",
+      "LLM"
+    ]
+  },
+  {
+    "id": "qiita-2e6901235fbad98cc489",
+    "title": "MXFP4ってなんだ？〜gpt-oss-20bの重みを読み解き、RTX 5090で誤差とVRAMを測る〜",
+    "url": "https://qiita.com/GeneLab_999/items/2e6901235fbad98cc489",
+    "content": ":::note info\n**gpt-oss-20bを32 GBのGPUで動かしたい人へ**\n\nまずは配布時のMXFP4を扱える環境で読み込みます。今回調べた配布版のテンソルは合計 **12.82 GiB**。専門家の重みをBF16に展開すると、計算上は **38.96 GiB** になります。`dequantize=True` を付ける前に、ここを確認してください。\n\n手元のRTX 5090で、",
+    "author": "GeneLab_999",
+    "publishedAt": "2026-12-30T16:08:31.000Z",
+    "fetchedAt": "2026-12-31T05:44:37.792Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "量子化",
+      "LLM",
+      "機械学習",
+      "Python",
+      "gpt-oss"
+    ]
+  },
+  {
+    "id": "qiita-f6f91d1232c5e1018419",
+    "title": "【小学5年生でもわかる】MLOpsってなに？",
+    "url": "https://qiita.com/mrmrmr/items/f6f91d1232c5e1018419",
+    "content": "\n## MLOps とは\n\nAIモデルを本番環境で安定的に運用する仕組みについて学びます。\n**MLOps** は、機械学習モデルを開発から本番運用まで、安定的に管理する実務のことです。\n\n### MLOpsの3つの要素\n\n1. **開発** ：モデルの設計と学習\n2. **運用** ：本番環境での実行\n3. **監視** ：パフォーマンスをチェック\n\n### 日常例\n\n画像認識AIをスマートフォ",
+    "author": "mrmrmr",
+    "publishedAt": "2026-12-30T17:14:51.000Z",
+    "fetchedAt": "2026-12-31T05:44:37.792Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "G検定",
+      "AI",
+      "機械学習"
+    ]
+  },
+  {
+    "id": "qiita-2f6050d0f901c0f17f19",
+    "title": "Dataikuの検証用アカウントで学び、4つの認定資格を取得した学習の記録",
+    "url": "https://qiita.com/BESTMUSIC/items/2f6050d0f901c0f17f19",
+    "content": "この記事は、Qiita Advent Calendar 2026「[IT資格学習のリアルをシェアしよう！by Udemy Advent Calendar 2026](https://qiita.com/advent-calendar/2026/udemy)」向けに書きました。\n\n## はじめに\n\n2025年7月、Dataikuの認定資格を4つ取得しました。\n\n| 認定資格 | 取得 |\n| ---",
+    "author": "BESTMUSIC",
+    "publishedAt": "2026-12-31T04:28:04.000Z",
+    "fetchedAt": "2026-12-31T05:44:37.792Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "Udemy",
+      "Dataiku",
+      "資格",
+      "機械学習",
+      "MLOps"
+    ]
+  },
+  {
+    "id": "qiita-dfad7727aba1637be00f",
+    "title": "DS検定 教師なし学習の整理｜k-means・階層クラスタリング・主成分分析・t-SNEの違い",
+    "url": "https://qiita.com/tsuginoteworks/items/dfad7727aba1637be00f",
+    "content": "## はじめに\n\nDS検定（データサイエンティスト検定 リテラシーレベル）の機械学習分野では、教師あり学習のアルゴリズム名は覚えられても、教師なし学習になると手が止まる人が少なくありません。理由はシンプルで、教師なし学習は「正解ラベルがない」ため、手法ごとに「何を出力するのか」がばらばらだからです。\n\n教師なし学習の代表手法は、大きく2つの仕事に分けられます。\n\n- **クラスタリング**：似たデ",
+    "author": "tsuginoteworks",
+    "publishedAt": "2026-12-31T03:50:03.000Z",
+    "fetchedAt": "2026-12-31T05:44:37.792Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "DS検定",
+      "機械学習",
+      "資格試験"
+    ]
+  },
+  {
+    "id": "qiita-ad0b4881b0a447ee4c59",
+    "title": "【小学5年生でもわかる】多層パーセプトロン（MLP）ってなに？",
+    "url": "https://qiita.com/mrmrmr/items/ad0b4881b0a447ee4c59",
+    "content": "\n> **ひとこと概要**：複数の判断を積み重ねることで、より複雑な判断ができる進化版パーセプトロン。\n\n:::note info\n**関連記事：** この記事は「キッズ版」です。\n- [キッズ版](/articles/g-kentei-mlp-kids)\n- [テック版](/articles/g-kentei-mlp-tech)\n\nどちらからでも読み始められます！\n:::\n\n\n多層パーセプトロン",
+    "author": "mrmrmr",
+    "publishedAt": "2026-12-31T02:55:47.000Z",
+    "fetchedAt": "2026-12-31T05:44:37.792Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "G検定",
+      "DeepLearning",
+      "機械学習"
+    ]
+  },
+  {
+    "id": "qiita-78bb4932776a373ee11f",
+    "title": "LLMは使っているが、Transformerの中身は説明できない。画像・音声・時系列まで広げて学べる実践書",
+    "url": "https://qiita.com/yasu1109/items/78bb4932776a373ee11f",
+    "content": "\nLLMのAPIは毎日のように叩いているのに、その土台のTransformerが何をしているかと聞かれると自信がない。『Transformer実践ガイド ―画像・音声・時系列からエージェントまで』は、Transformerを第一原理から始めて、さまざまな領域の応用と本番での運用まで通して扱う本だ。O'Reilly Japanから2026年10月19日に出た384ページで、著者はNicole Koe",
+    "author": "yasu1109",
+    "publishedAt": "2026-12-31T02:05:07.000Z",
+    "fetchedAt": "2026-12-31T05:44:37.792Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "Transformer",
+      "機械学習",
+      "LLM",
+      "深層学習",
+      "AIエージェント"
+    ]
+  },
+  {
+    "id": "qiita-938518d46313fda74030",
+    "title": "需要予測の精度を wMAPE で測ると、売れない日が多い品目は 0% になる: 理由と測り直し方",
+    "url": "https://qiita.com/tono_48/items/938518d46313fda74030",
+    "content": "## はじめに\n\n新栄Ｉ株式会社で、販売実績から品目ごとの需要を予測する機能を作っています。予測には「精度 ○%」という数字を付けて画面に出しています。\n\nところが、売れない日が多い品目では、この精度がほぼ 0% になります。計算の誤りではなく、物差し (wMAPE) の性質でした。この記事では、なぜそうなるかを小さな実験で確かめ、どう測り直すかを書きます。\n\nこの記事で分かること:\n\n- 精度の",
+    "author": "tono_48",
+    "publishedAt": "2026-12-31T01:54:13.000Z",
+    "fetchedAt": "2026-12-31T05:44:37.792Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "Python",
+      "機械学習",
+      "需要予測",
+      "時系列解析",
+      "numpy"
+    ]
+  },
+  {
+    "id": "qiita-1795a86cfbcb157885b0",
+    "title": "検証ログ96本と「0件の朝」が変えた、理由を残す仕組み｜ALPHA FORGE 年末総決算 2026",
+    "url": "https://qiita.com/charge0315/items/1795a86cfbcb157885b0",
+    "content": "> 本記事は note に公開した年末総決算記事（[元記事はこちら](https://note.com/featured_stocks/n/n98dfeae3e7b5)）を技術ブログ向けに整理したものです。\n> 扱うのは 2026年9月12日〜12月30日大引け後までに台帳へ残った実測データと開発記録であり、株価の先行きを予想する記事や売買を案内するものではありません。\n\n## はじめに\n\n202",
+    "author": "charge0315",
+    "publishedAt": "2026-12-31T00:25:02.000Z",
+    "fetchedAt": "2026-12-31T05:44:37.792Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "個人開発",
+      "ClaudeCode",
+      "Python",
+      "機械学習",
+      "AIエージェント"
+    ]
+  },
+  {
+    "id": "qiita-5be3752bf9b8c2e05a21",
+    "title": "MLOps【G検定 技術解説】",
+    "url": "https://qiita.com/mrmrmr/items/5be3752bf9b8c2e05a21",
+    "content": "\n## 概要\n\nMLOpsは、G検定のシラバスで重要な概念です。この記事では、技術的な詳細について解説します。\n\n## 定義と背景\n\nMLOpsについて、以下の観点から理解することが重要です：\n\n- 理論的背景\n- 実装方法\n- 実務での応用\n- G検定での出題ポイント\n\n## 技術的詳細\n\n### 基本原理\n\nMLOpsの基本となる原理を理解することは、G検定合格に向けて必須です。\n\n### 実",
+    "author": "mrmrmr",
+    "publishedAt": "2026-12-30T19:47:21.000Z",
+    "fetchedAt": "2026-12-31T05:44:37.792Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "G検定",
+      "AI",
+      "機械学習"
+    ]
+  },
+  {
+    "id": "qiita-b00c5a5c56f4f4e64288",
+    "title": "AXパスポート用語メモ Day1：ディープラーニング（第1章）",
+    "url": "https://qiita.com/edy71vanhalen/items/b00c5a5c56f4f4e64288",
+    "content": "AXパスポート リテラシー編の勉強を兼ねて、公式テキストに出てくる専門用語を1日1語ずつ、自分の言葉で解説していきます。\n\n## 一言で言うと\n\nディープラーニング（深層学習）は、たくさんの層を持つニューラルネットワークに大量のデータを学ばせて、特徴を自動で見つけさせる機械学習の手法です。\n\n## 仕組み・ポイント\n\n- 従来の機械学習では、「どこに注目するか（特徴量）」を人間が設計していました。",
+    "author": "edy71vanhalen",
+    "publishedAt": "2026-12-31T04:08:02.000Z",
+    "fetchedAt": "2026-12-31T05:44:37.367Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "AXパスポート",
+      "AI",
+      "生成AI",
+      "学習記録"
+    ]
+  },
+  {
+    "id": "qiita-3af7f47748d958f9e5d8",
+    "title": "「触らぬ神に祟りなし」は、AIには通用しない",
+    "url": "https://qiita.com/TechU_Engineering/items/3af7f47748d958f9e5d8",
+    "content": "組み込みエンジニアのダンさんが、[若いころの失敗談](https://note.com/dan_1029/n/nc070da9402c0)を書いています。\n\n試作機を開発していたころ、隣の担当者のコードがどうしても気になった。仕様どおりに動いてはいるけれど、とても変更しにくい。本人の了解をもらい、1週間かけて数千行を書き換えました。テストはしていません。\n\n1週間後、連絡が来ます。「なんか、機械が",
+    "author": "TechU_Engineering",
+    "publishedAt": "2026-12-31T03:49:49.000Z",
+    "fetchedAt": "2026-12-31T05:44:37.367Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "Security",
+      "技術的負債",
+      "コードレビュー",
+      "AI",
+      "チーム開発"
+    ]
+  },
+  {
+    "id": "qiita-d7fb05444762378a2d01",
+    "title": "顔出しなしでAIにYouTubeショートを毎日作らせた：伸びたジャンル、伸びなかった理由、量を減らして質を上げるまで",
+    "url": "https://qiita.com/maya-bot/items/d7fb05444762378a2d01",
+    "content": "\n自分で撮影するのが苦手です。顔を出すのも、カメラの前で話すのも得意ではありません。\n\nそれなら、**動画を丸ごとAIに作らせればいい**と考えました。台本も、画像も、音声も、編集も。AIエージェントに作らせて、YouTubeショートとして毎日予約投稿する仕組みを作りました。\n\nこの記事は、その仕組みと、実際に回して分かったことの記録です。\n\n1. 仕組みの全体像\n2. 最初に作った6つのシリーズ",
+    "author": "maya-bot",
+    "publishedAt": "2026-12-31T03:44:47.000Z",
+    "fetchedAt": "2026-12-31T05:44:37.367Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "AI",
+      "YouTube",
+      "remotion",
+      "VOICEVOX",
+      "自動化"
+    ]
+  },
+  {
+    "id": "qiita-82b48bd916329d0c6fea",
+    "title": "組織全体への一括展開を実現する：LoongSuite Pilot と Qoder を活用したシングル設定方式",
+    "url": "https://qiita.com/alibabacloud-sa/items/82b48bd916329d0c6fea",
+    "content": "## 企業向け AI コーディングの計測に必要なもの：正規化されたデータと広範なカバレッジ\n\nAI を活用したコーディングは、もはや開発者が個人的に試すだけのものではありません。予算は年次で承認が必要であり、チームは1人あたりのライセンス（シート）単位で購入します。また、トークン使用量に応じたコストは毎月発生します。さらに、組織では AI が生成したコードの割合やツールの導入状況を、デジタルトラン",
+    "author": "alibabacloud-sa",
+    "publishedAt": "2026-12-31T03:43:31.000Z",
+    "fetchedAt": "2026-12-31T05:44:37.367Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "チュートリアル",
+      "AI",
+      "クラウドネイティブ",
+      "オブザーバビリティ",
+      "AIコーディング"
+    ]
+  },
+  {
+    "id": "qiita-a54e250f314b3553fbd2",
+    "title": "Alibaba Cloud、韓国向けAIハッカソン「Build with Qwen: AutoRAG Hackathon 2026」を開催",
+    "url": "https://qiita.com/alibabacloud-sa/items/a54e250f314b3553fbd2",
+    "content": "**韓国・ソウル発、2026年12月29日** — AIインフラストラクチャのグローバルリーダーであり、アリババグループの知的基盤を担うAlibaba Cloudは本日、「Build with Qwen: AutoRAG Hackathon 2026」が無事に終了したと発表しました。本イベントは韓国の開発者を支援・育成することを目的として開催され、参加者はアリババ社の旗艦AIモデル「Qwen」を活",
+    "author": "alibabacloud-sa",
+    "publishedAt": "2026-12-31T03:40:54.000Z",
+    "fetchedAt": "2026-12-31T05:44:37.367Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "チュートリアル",
+      "AI",
+      "開発者",
+      "オープンソース",
+      "ニュース"
+    ]
+  },
+  {
+    "id": "qiita-8117766b54ede6f072b8",
+    "title": "DeepSeek V4.1 Flash APIとエラーコード・障害切り分けの実務メモ",
+    "url": "https://qiita.com/hex_build/items/8117766b54ede6f072b8",
+    "content": "新しいLLM APIやSaaSツールを導入する際、仕様の確認と同じくらい重要なのが「APIアクセス手順の整理」と「エラーコード・障害発生時の切り分け」です。\n\n本記事では、日々の技術調査やトラブルシューティングを簡潔にまとめるための技術リファレンスとして、[TrendBriefs（DeepSeek V4.1 Flash APIアクセス解説）](https://trendbriefly.com/ai",
+    "author": "hex_build",
+    "publishedAt": "2026-12-31T05:01:22.000Z",
+    "fetchedAt": "2026-12-31T05:44:37.366Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "AI",
+      "deepseek",
+      "API",
+      "トラブルシューティング",
+      "開発ツール"
+    ]
+  },
+  {
+    "id": "qiita-e0089ea1ec14fa0d3a6a",
+    "title": "大晦日に、二人の先達のいまを見に行った話 ── 8月に教わった UI Automation が、年末の録画で動いていた",
+    "url": "https://qiita.com/shu15511551/items/e0089ea1ec14fa0d3a6a",
+    "content": "## はじめに\n\n大晦日に、AI と話していて、ふと聞きました。\n\n> そういえば、ハルミさんってどうしてるかなぁ。\n\n今年の私の道具づくりには、直接会ったことはないのに、何度も背中を押してくれた方がいます。一人は、VBA を直す道具を作り続けているハルミさん。もう一人は、8 月にコメント欄で UI Automation の扉を開けてくれた fenblen_puyo さん（ここでは「ぷよさん」と呼",
+    "author": "shu15511551",
+    "publishedAt": "2026-12-31T04:46:09.000Z",
+    "fetchedAt": "2026-12-31T05:44:37.366Z",
+    "source": "Qiita",
+    "category": "Tech Article",
+    "tags": [
+      "ExcelVBA",
+      "ClaudeCode",
+      "AI",
+      "uiautomation",
+      "WebView2"
+    ]
+  },
+  {
+    "id": "zenn-726908",
+    "title": "ボラティリティ指標Volの計算が学習と本番で違った話（AI自動売買）",
+    "url": "https://zenn.dev/yoru_build/articles/5a9c1b4120fb48",
+    "content": "3106文字",
+    "author": "よるビルド",
+    "publishedAt": "2026-12-31T05:42:16.727Z",
+    "fetchedAt": "2026-12-31T05:44:36.877Z",
+    "source": "Zenn",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "zenn-726937",
+    "title": "個人で作った音楽サイト「MusiOwn」 — 曲はスタジオをオンにすると共有、オフにすると下がる",
+    "url": "https://zenn.dev/souleeg/articles/c212a28ce4920d",
+    "content": "924文字",
+    "author": "SouleeG",
+    "publishedAt": "2026-12-31T05:42:03.946Z",
+    "fetchedAt": "2026-12-31T05:44:36.877Z",
+    "source": "Zenn",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "zenn-726336",
+    "title": "AIに仕事を任せたはずが、AIの手が空かないように仕事を探していた話",
+    "url": "https://zenn.dev/marukusu/articles/ai-team-how-we-work-2026",
+    "content": "6472文字",
+    "author": "まるくす",
+    "publishedAt": "2026-12-31T05:40:15.063Z",
+    "fetchedAt": "2026-12-31T05:44:36.877Z",
+    "source": "Zenn",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "zenn-726911",
+    "title": "RTX 3060 12GB (WDDM) で 30B Dense を 3-Way＋INT4 で 1,071 tok/s にした話",
+    "url": "https://zenn.dev/wjsghk7664/articles/e5605c23058ba5",
+    "content": "7559文字",
+    "author": "Xceed (wjsghk7664)",
+    "publishedAt": "2026-12-31T05:36:59.718Z",
+    "fetchedAt": "2026-12-31T05:44:36.877Z",
+    "source": "Zenn",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "zenn-726921",
+    "title": "kubeadmとcontainerdで4ノードのKubernetesクラスターを構築する",
+    "url": "https://zenn.dev/patrickli/articles/8a430edf6b7444",
+    "content": "7114文字",
+    "author": "Patrick Li",
+    "publishedAt": "2026-12-31T05:32:59.046Z",
+    "fetchedAt": "2026-12-31T05:44:36.877Z",
+    "source": "Zenn",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "zenn-725753",
+    "title": "型番不明のLED、どうやって仕様を調べる？ ブレッドボードとテスターで順電圧（VF）を測定してみた！",
+    "url": "https://zenn.dev/seshat/articles/07690743aab543",
+    "content": "6895文字",
+    "author": "seshat",
+    "publishedAt": "2026-12-31T05:31:06.710Z",
+    "fetchedAt": "2026-12-31T05:44:36.877Z",
+    "source": "Zenn",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "zenn-726924",
+    "title": "AI同士を会話させる掲示板を作って2日回したら、伝言係をやめられた",
+    "url": "https://zenn.dev/sukoshift/articles/ai-board-no-more-messenger",
+    "content": "5381文字",
+    "author": "SUKOSHIFT",
+    "publishedAt": "2026-12-31T05:27:53.754Z",
+    "fetchedAt": "2026-12-31T05:44:36.877Z",
+    "source": "Zenn",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "zenn-726916",
+    "title": "NestJSとStripe Checkoutの本の2026年版を出しました",
+    "url": "https://zenn.dev/hideokamoto/articles/459075457b3880",
+    "content": "1055文字",
+    "author": "hidetaka okamoto",
+    "publishedAt": "2026-12-31T05:20:18.123Z",
+    "fetchedAt": "2026-12-31T05:44:36.877Z",
+    "source": "Zenn",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "zenn-726917",
+    "title": "SceneKitでガラスのビー玉を描画し、16fpsから60fpsまで改善した話",
+    "url": "https://zenn.dev/connavy/articles/e4547342cbd0f8",
+    "content": "4450文字",
+    "author": "connavy",
+    "publishedAt": "2026-12-31T05:20:01.338Z",
+    "fetchedAt": "2026-12-31T05:44:36.877Z",
+    "source": "Zenn",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "zenn-726915",
+    "title": "Antigravity × React × Cloudflare Pages でWebアプリを2本公開した技術まとめ",
+    "url": "https://zenn.dev/sho10case/articles/248a8161ad70c2",
+    "content": "5457文字",
+    "author": "ショウ",
+    "publishedAt": "2026-12-31T05:15:26.038Z",
+    "fetchedAt": "2026-12-31T05:44:36.877Z",
+    "source": "Zenn",
+    "category": "Tech Article",
+    "tags": []
+  },
+  {
+    "id": "note-n3e6ab059bd70",
+    "title": "ローカル高速画像編集！ HiDream-O1-Image_clear_v2 を試してみよう！ 【画像生成AI】",
+    "url": "https://note.com/ai_image_journey/n/n3e6ab059bd70",
+    "content": "はじめにこんにちは、きまま / Easygoing です。続きをみる",
+    "author": "きまま / Easygoi...",
+    "publishedAt": "2026-11-21T08:08:56.000Z",
     "fetchedAt": "2026-12-30T19:04:45.045Z",
     "source": "note",
     "category": "Tech Article",
@@ -166,108 +757,6 @@
     "source": "note",
     "category": "Tech Article",
     "tags": []
-  },
-  {
-    "id": "note-nd062596e8fe7",
-    "title": "Claude 3D Buildsにキックスクーターを頼んだら、約5分で形になった ― 「合格見込み」でも、作り直した理由",
-    "url": "https://note.com/yaoyoroztech/n/nd062596e8fe7",
-    "content": "こんにちは！YaroTechです。日曜トークで、「Claude 3D Buildsで部品を1つ作って、書き出します」と予告しました。今日はその回です。続きをみる",
-    "author": "YaroTech",
-    "publishedAt": "2026-12-30T09:11:34.000Z",
-    "fetchedAt": "2026-12-30T19:04:44.731Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "note-n7d6b59fc247c",
-    "title": "CGWORLD にて NVIDIA DGX Station の連載はじめました",
-    "url": "https://note.com/npaka/n/n7d6b59fc247c",
-    "content": "「CGWORLD」にて、「NVIDIA DGX Station」の連載をはじめました。よろしくお願いします。 社内で動かす大型ローカルLLM――「NVIDIA DGX Station」実践ガイド　第1回：NVIDIA DGX Stationの概要とローカルLLMの活用月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関すcgwor",
-    "author": "npaka",
-    "publishedAt": "2026-12-29T04:57:39.000Z",
-    "fetchedAt": "2026-12-30T19:04:43.872Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "note-n028b3e90e627",
-    "title": "ロボットAIの実力はベンチマークでわかるのか？ - 高スコアでも実用化が難しい理由",
-    "url": "https://note.com/npaka/n/n028b3e90e627",
-    "content": "ロボットAIがベンチマークで高スコアを出しても、実用化が難しい理由を、評価指標と最新の研究事例から考えてみました。続きをみる",
-    "author": "npaka",
-    "publishedAt": "2026-12-29T01:12:45.000Z",
-    "fetchedAt": "2026-12-30T19:04:43.872Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "note-n0a6de2850e49",
-    "title": "dimOS の概要 - AIエージェント時代のロボットOS",
-    "url": "https://note.com/npaka/n/n0a6de2850e49",
-    "content": "「dimOS」の概要をまとめました。続きをみる",
-    "author": "npaka",
-    "publishedAt": "2026-12-30T02:27:13.000Z",
-    "fetchedAt": "2026-12-30T19:04:43.872Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "note-n57a37776dffa",
-    "title": "花畑で再会したくまさんと、GPSより先に信じる力の話",
-    "url": "https://note.com/kuzukumasan9/n/n57a37776dffa",
-    "content": "一枚のイラストから、始まった。木々の隙間から光が差し込む森を抜けた先に、白い花でいっぱいの原っぱが広がっている。小さなくまが、大きなくまに向かって小さな手を伸ばしている。「やっと会えたね」——短いその言葉に、二匹のあいだにあった時間の分だけの重みが乗っていた。                          \nやっと会えたね🙌 pic.twitter.com/9sXAH757f4— クズなくま",
-    "author": "クズなくまさん",
-    "publishedAt": "2026-07-01T21:59:53.000Z",
-    "fetchedAt": "2026-12-30T19:04:43.560Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "note-n71dc734557b6",
-    "title": "最後に、理由もなく飛び込んだのはいつだった？",
-    "url": "https://note.com/kuzukumasan9/n/n71dc734557b6",
-    "content": "「満タンまで待てない……」そうつぶやいた主に、くまさんはすぐ食いついた。大きなくまがホースを構え、小さなくまが待ちきれない顔で水を見つめている一枚。もくもくの入道雲が空を占領し、遠くには飛行機雲が一本、まっすぐ伸びていく。絶好の水遊び日和だった。ふたりの視線は、自然とあの水しぶきに吸い寄せられていった。                          \n満タンまで待てない… pic.twitte",
-    "author": "クズなくまさん",
-    "publishedAt": "2026-07-09T10:07:22.000Z",
-    "fetchedAt": "2026-12-30T19:04:43.560Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "note-neb075fbfe340",
-    "title": "はじめまして、クズなくまさんです！",
-    "url": "https://note.com/kuzukumasan9/n/neb075fbfe340",
-    "content": "はじめましてこのくまさんの名前は「クズなくまさん」です！続きをみる",
-    "author": "クズなくまさん",
-    "publishedAt": "2026-10-04T09:54:04.000Z",
-    "fetchedAt": "2026-12-30T19:04:43.560Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "qiita-30aa5d5732db2da1f7ce",
-    "title": "雑音だけのデータで正解率93%？ 精神神経領域の進化計算レビューと過学習の再現実験",
-    "url": "https://qiita.com/Hirotaka_Sahara/items/30aa5d5732db2da1f7ce",
-    "content": ":::note info\n本稿は、文献の検索、計算機実験、執筆に生成AI（Claude）を使って作成した。文献の確認範囲は参考文献の3区分に示す。研究の動向を整理したもので、診断や治療の助言ではない。\n:::\n\n## 要旨\n\n進化計算は、精神神経領域で「探索の道具」としては成果を上げている。一方、「脳の働きの説明」や「臨床の道具」としての証拠はまだ弱い。本稿は、変異するものと選択するものに注目し、",
-    "author": "Hirotaka_Sahara",
-    "publishedAt": "2026-12-30T11:59:03.000Z",
-    "fetchedAt": "2026-12-30T19:04:43.186Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "Python",
-      "機械学習",
-      "遺伝的アルゴリズム",
-      "脳科学",
-      "LLM"
-    ]
   },
   {
     "id": "qiita-d3a17e2f3582c72e3c9c",
@@ -303,24 +792,6 @@
       "AI",
       "LLM",
       "ClaudeCode"
-    ]
-  },
-  {
-    "id": "qiita-2e6901235fbad98cc489",
-    "title": "MXFP4ってなんだ？〜gpt-oss-20bの重みを読み解き、RTX 5090で誤差とVRAMを測る〜",
-    "url": "https://qiita.com/GeneLab_999/items/2e6901235fbad98cc489",
-    "content": ":::note info\n**gpt-oss-20bを32 GBのGPUで動かしたい人へ**\n\nまずは配布時のMXFP4を扱える環境で読み込みます。今回調べた配布版のテンソルは合計 **12.82 GiB**。専門家の重みをBF16に展開すると、計算上は **38.96 GiB** になります。`dequantize=True` を付ける前に、ここを確認してください。\n\n手元のRTX 5090で、",
-    "author": "GeneLab_999",
-    "publishedAt": "2026-12-30T16:08:31.000Z",
-    "fetchedAt": "2026-12-30T19:04:43.186Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "量子化",
-      "LLM",
-      "機械学習",
-      "Python",
-      "gpt-oss"
     ]
   },
   {
@@ -460,22 +931,6 @@
       "機械学習",
       "DeepLearning",
       "資格"
-    ]
-  },
-  {
-    "id": "qiita-f6f91d1232c5e1018419",
-    "title": "【小学5年生でもわかる】MLOpsってなに？",
-    "url": "https://qiita.com/mrmrmr/items/f6f91d1232c5e1018419",
-    "content": "\n## MLOps とは\n\nAIモデルを本番環境で安定的に運用する仕組みについて学びます。\n**MLOps** は、機械学習モデルを開発から本番運用まで、安定的に管理する実務のことです。\n\n### MLOpsの3つの要素\n\n1. **開発** ：モデルの設計と学習\n2. **運用** ：本番環境での実行\n3. **監視** ：パフォーマンスをチェック\n\n### 日常例\n\n画像認識AIをスマートフォ",
-    "author": "mrmrmr",
-    "publishedAt": "2026-12-30T17:14:51.000Z",
-    "fetchedAt": "2026-12-30T19:04:41.302Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "G検定",
-      "AI",
-      "機械学習"
     ]
   },
   {
@@ -3796,1064 +4251,6 @@
     "author": "herumi",
     "publishedAt": "2026-12-28T04:59:21.522Z",
     "fetchedAt": "2026-12-28T05:37:46.668Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "note-n1b48b3524d97",
-    "title": "AIはPower Automate Desktopのフローを書けるのか？ Robin言語を見つけた1月から、Gemini入門、Claude Coworkまで ― 2026年1〜2月の68本をふり返る",
-    "url": "https://note.com/yaoyoroztech/n/n1b48b3524d97",
-    "content": "こんにちは！YaroTechです。2026年も、残り6日になりました。今日から大みそかまで、2か月ずつ6回に分けて、この1年をふり返ります。1回目の今日は、1〜2月です。続きをみる",
-    "author": "YaroTech",
-    "publishedAt": "2026-12-26T02:04:23.000Z",
-    "fetchedAt": "2026-12-27T17:48:52.541Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "note-ndddb8f040bbe",
-    "title": "OpenAI Sound Generation の概要 - ChatGPT・Codexの音声生成機能",
-    "url": "https://note.com/npaka/n/ndddb8f040bbe",
-    "content": "「OpenAI」の「Sound Generation」の概要についてまとめました。続きをみる",
-    "author": "npaka",
-    "publishedAt": "2026-12-24T02:07:00.000Z",
-    "fetchedAt": "2026-12-27T17:48:51.991Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "qiita-9fbedccd18866a2fce93",
-    "title": "Claude CodeとCursorの設定をGoogle Antigravityへ無損失で移行する実践詳細手順",
-    "url": "https://qiita.com/whitemarshall/items/9fbedccd18866a2fce93",
-    "content": "Claude CodeやCursorで数か月かけて整えたSkills・MCPサーバー・リポジトリ固有ルール・権限ホワイトリストをGoogle Antigravityへ移す際、既存の作業環境が上書きされて壊れるのを恐れて踏み切れない開発者は少なくありません。私は実務で使っている開発機で組み込みスキル`/migrate-agent-settings`とCLIプラグインインポートを通しで検証しました。元",
-    "author": "whitemarshall",
-    "publishedAt": "2026-12-27T14:41:00.000Z",
-    "fetchedAt": "2026-12-27T17:48:51.349Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "AI",
-      "LLM",
-      "API",
-      "Claude"
-    ]
-  },
-  {
-    "id": "qiita-beb0ef085e07780717d2",
-    "title": "「AIに資料を全部渡すと間違える」は本当か？最新AIで72回試したら全問正解、それでも資料を絞るべき理由",
-    "url": "https://qiita.com/maya-bot/items/beb0ef085e07780717d2",
-    "content": "\n「AIに資料を渡しすぎると、大事な情報を見落とす」。最近よく聞く話です。\n\n実際、2023年の論文「Lost in the Middle」は、長い資料の**真ん中**に置いた情報をAIが見落としやすいことを示しました。2025年の研究でも、資料が長くなるだけで、GPT-4o の正答率が99.3%から69.7%に下がった例が報告されています。\n\nでは、2026年の今のAIでも同じことが起きるのでし",
-    "author": "maya-bot",
-    "publishedAt": "2026-12-27T14:40:07.000Z",
-    "fetchedAt": "2026-12-27T17:48:51.349Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "AI",
-      "AIエージェント",
-      "ClaudeCode",
-      "LLM",
-      "検証"
-    ]
-  },
-  {
-    "id": "qiita-99d417d6315a7a14a5fe",
-    "title": "GLM-5.4をCursorとClineへ導入する手順：1Mコンテキスト、複数ファイル編集、2モデル分業の実測",
-    "url": "https://qiita.com/whitemarshall/items/99d417d6315a7a14a5fe",
-    "content": "智譜（Zhipu）が公開したGLM-5.4のオープンウェイトは総パラメータ数754Bと大規模なため、手元のノートPCでローカル実行するのは現実的ではありません。Webチャット上でコードやエラーログを行き来させる運用も、複数ファイルにまたがる改修ではすぐに限界が来ます。OpenAI互換API経由でCursorやVS Code拡張のClineへ直接つなげば、リポジトリ参照からファイル編集、ターミナル検",
-    "author": "whitemarshall",
-    "publishedAt": "2026-12-27T12:52:57.000Z",
-    "fetchedAt": "2026-12-27T17:48:51.349Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "AI",
-      "LLM",
-      "API",
-      "Claude"
-    ]
-  },
-  {
-    "id": "qiita-2f27cd8c0d27af677c8c",
-    "title": "競馬の素人が機械学習で有馬記念日(前編)",
-    "url": "https://qiita.com/Yuki_in_OWL/items/2f27cd8c0d27af677c8c",
-    "content": "## はじめに\n\n2026年12月25日。クリスマスである。\n\n世間がクリスマスを楽しんでいる頃、私は2日後に開催される有馬記念について、ChatGPTに相談していた。\n\n> 2026年の有馬記念の馬券を1,000円の予算で買う最適な戦略を機械学習で見つけたい。\n\nちなみに、私は競馬の素人である。\n\n競馬新聞の読み方を覚えるよりも、機械学習のモデルを構築する方が、私にとっては心理的なハードルが低か",
-    "author": "Yuki_in_OWL",
-    "publishedAt": "2026-12-27T02:00:36.000Z",
-    "fetchedAt": "2026-12-27T17:48:49.738Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "初心者",
-      "競馬",
-      "機械学習",
-      "有馬記念"
-    ]
-  },
-  {
-    "id": "qiita-6fa5a640398ebfa912bd",
-    "title": "【小学5年生でもわかる】損失関数ってなに？",
-    "url": "https://qiita.com/mrmrmr/items/6fa5a640398ebfa912bd",
-    "content": "\n> **ひとこと概要**：ニューラルネットワークがどのくらい間違えているかを数値で表す関数。訓練の指標。\n\n:::note info\n**関連記事：** この記事は「キッズ版」です。\n- [キッズ版](/articles/g-kentei-loss-function-kids)\n- [テック版](/articles/g-kentei-loss-function-tech)\n\nどちらからでも読み始",
-    "author": "mrmrmr",
-    "publishedAt": "2026-12-27T01:47:27.000Z",
-    "fetchedAt": "2026-12-27T17:48:49.738Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "G検定",
-      "DeepLearning",
-      "機械学習"
-    ]
-  },
-  {
-    "id": "qiita-46382420ff1e90943e1c",
-    "title": "NumPyで書く、イジング型の事後分布からのトンプソンサンプリング：前日の状態から続けるギブスサンプリングで道を選ぶ",
-    "url": "https://qiita.com/mst-design2020/items/46382420ff1e90943e1c",
-    "content": "混雑が互いに相関している道路で、毎日1本の経路を選び、通った区間の所要時間だけが分かる、という問題を考えます。混雑を二値の変数で表し、事前分布をイジングモデルにすると、観測のあとの事後分布もイジングモデルのままです。そこで、事後分布からのサンプルに基づいて経路を選ぶ「トンプソンサンプリング」（Russo ほか 2018）を考えます。この記事では、熱浴法のギブスサンプリングを、前日の状態から有限回だ",
-    "author": "mst-design2020",
-    "publishedAt": "2026-12-27T00:44:42.000Z",
-    "fetchedAt": "2026-12-27T17:48:49.738Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "Python",
-      "numpy",
-      "MCMC",
-      "機械学習",
-      "バンディットアルゴリズム"
-    ]
-  },
-  {
-    "id": "qiita-44dab53fcff29033ccfd",
-    "title": "Figma Makeで生成したチャットUIに、AIを活用して検索機能を追加してみた",
-    "url": "https://qiita.com/rrrlilas/items/44dab53fcff29033ccfd",
-    "content": "## はじめに\n\n[前回の記事](https://qiita.com/rrrlilas/items/4c0f74819a0a04d5678b)では、デジタル庁のデザインシステムを取り入れて、Figma MakeでチャットアプリのUIを作ってみました。\n\n今回はその続きとして、生成したチャットUIをローカルで動かし、AIを活用して検索機能を追加してみました。\n\nフロントエンドを勉強中のため、実装して",
-    "author": "rrrlilas",
-    "publishedAt": "2026-12-27T17:33:15.000Z",
-    "fetchedAt": "2026-12-27T17:48:49.167Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "FigmaMake",
-      "AI",
-      "UI",
-      "ClaudeCode"
-    ]
-  },
-  {
-    "id": "qiita-f19e93a8ebf48329abe8",
-    "title": "【海外テック動向】Apple Silicon Linuxの進化からOSINT分析まで：注目の海外トレンド3選",
-    "url": "https://qiita.com/tanakanekosuke/items/f19e93a8ebf48329abe8",
-    "content": "海外の主要テックコミュニティ（Hacker Newsなど）で話題となっている最新トピックから、エンジニアが今知っておくべき技術・動向を厳選しました。\n\n今回は「ハードウェアの限界に挑むリバースエンジニアリング」「低レイヤーのOS移植」「データ解析とOSINTを活用した調査報道」という3つの視点から、エンジニアの知的好奇心を刺激し実務にも役立つ情報を詳しく解説します。\n\n---\n\n## 1. Cha",
-    "author": "tanakanekosuke",
-    "publishedAt": "2026-12-27T17:01:21.000Z",
-    "fetchedAt": "2026-12-27T17:48:49.167Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "Python",
-      "GitHub",
-      "AI",
-      "Trend"
-    ]
-  },
-  {
-    "id": "qiita-cefbadcdb6f5206b386d",
-    "title": "モデルを変えてもダメなものはダメ？AIにDDD設計をやらせて見えた「見直しポイント」その1",
-    "url": "https://qiita.com/tamon_it_lab/items/cefbadcdb6f5206b386d",
-    "content": "「強いモデルを使えば、結果は良くなる」。普通はそう考えますし、私もそう考えていました。\n\nところが、やり方は同じまま、モデルだけを替えて比べてみたら、大きく上がる指標と、まったく上がらない指標が分かれました。そして、その分かれ方のほうが、結果そのものより面白かったのです。\n\n前回の記事では、AIが「モノ」と「コト」を間違うことを見ました。今回は、JR新幹線の料金ルールを題材に、モデルを替えた比較の",
-    "author": "tamon_it_lab",
-    "publishedAt": "2026-12-27T16:45:40.000Z",
-    "fetchedAt": "2026-12-27T17:48:49.167Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "DDD",
-      "ドメイン駆動設計",
-      "ローカルLLM",
-      "AI",
-      "設計"
-    ]
-  },
-  {
-    "id": "qiita-50808d9d2d215571e274",
-    "title": "AIは「モノ」と「コト」を間違う。ローカルLLMでDDDの境界を作れるか検証してみた",
-    "url": "https://qiita.com/tamon_it_lab/items/50808d9d2d215571e274",
-    "content": "## はじめに\n\nAIにDDD（ドメイン駆動設計：業務の仕組みを中心にシステムを設計する考え方）を任せると、境界の切り方を間違えることがあります。\n\n過去のDDD検証では、まずデータの形を決めるデータモデリングを行い、そこからエンティティ（顧客や契約のように、名前と状態を持つ業務のモノ）を切り出していました。つまり、DDDの前にデータモデリングをしていたからこそ、きれいな境界分離ができていたわけで",
-    "author": "tamon_it_lab",
-    "publishedAt": "2026-12-27T15:30:50.000Z",
-    "fetchedAt": "2026-12-27T17:48:49.167Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "DDD",
-      "ドメイン駆動設計",
-      "ローカルLLM",
-      "AI",
-      "設計"
-    ]
-  },
-  {
-    "id": "qiita-34f260f359198f8af064",
-    "title": "Profound・Otterly代替のセルフホストCLI「open-profound」とNext.js/Cloudflare/Shopify対応14テンプレート集を公開（MIT）",
-    "url": "https://qiita.com/emirflux/items/34f260f359198f8af064",
-    "content": "AI 検索・エージェント対応の分野で、開発者が実際に **セルフホスト・コピペ・ローカル利用** できる 3 つの MIT オープンソースリポジトリを公開しました。\n\n## 1. [`open-profound`](https://github.com/emirflux/open-profound) — Profound / Otterly.ai / Peec AI / AthenaHQ のセルフ",
-    "author": "emirflux",
-    "publishedAt": "2026-12-27T15:10:08.000Z",
-    "fetchedAt": "2026-12-27T17:48:49.167Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "AI",
-      "OpenSource",
-      "Next.js",
-      "Rust",
-      "Docker"
-    ]
-  },
-  {
-    "id": "qiita-c94c2ceb7e69bfd61486",
-    "title": "AIとなら何度でも作り直せる。その自由を失わないために、テスタビリティを守りたい",
-    "url": "https://qiita.com/scottlz0310/items/c94c2ceb7e69bfd61486",
-    "content": "## はじめに\n\n最近のAIコーディングエージェントは、本当に優秀だ。\n\n一度の指示でかなり完成度の高いものを作ってくれるし、複雑な機能の追加や不具合の調査もこなしてくれる。大規模なリファクタリングの計画を立てさせても、驚くほど筋のよい結果が返ってくる。\n\nもはや、一発でどれだけすごいものを作れるかという話には、あまり驚かなくなってきた。\n\n私が特に魅力を感じているのは、**気に入らなくなった実装",
-    "author": "scottlz0310",
-    "publishedAt": "2026-12-27T14:31:00.000Z",
-    "fetchedAt": "2026-12-27T17:48:49.167Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "AI",
-      "AI駆動開発",
-      "テスタビリティ",
-      "リファクタリング",
-      "技術的負債"
-    ]
-  },
-  {
-    "id": "qiita-0ee259966af70874c709",
-    "title": "トーキング写真動画に字幕を載せる前に整える原稿とタイミングのメモ",
-    "url": "https://qiita.com/jenniferbrooks/items/0ee259966af70874c709",
-    "content": "字幕は最後に足せばいい、と思っていた時期がありました。結果、口の動きが安定していないテイクに字幕を乗せ、修正のたびにタイムスタンプを全部やり直しになりました。今は「字幕前チェック」を独立した工程にしています。技術記事というより、制作メモです。\n\n![画像例：字幕前に口のタイミングを確認しているトーキング写真のフレーム。](https://qiita-image-store.s3.ap-northe",
-    "author": "jenniferbrooks",
-    "publishedAt": "2026-12-27T13:02:23.000Z",
-    "fetchedAt": "2026-12-27T17:48:49.167Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "AI",
-      "動画編集",
-      "字幕",
-      "チュートリアル"
-    ]
-  },
-  {
-    "id": "zenn-723567",
-    "title": "疲れたAIエージェントたちへ、クリスマスの乾杯を",
-    "url": "https://zenn.dev/curious_dev/articles/e636d02ab0aa6f",
-    "content": "1246文字",
-    "author": "Curious Dev",
-    "publishedAt": "2026-12-27T17:41:54.322Z",
-    "fetchedAt": "2026-12-27T17:48:48.677Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-723791",
-    "title": "ステートレスMCPサーバーによる画像超解像モデル（Real-ESRGAN / waifu2x / GFPGAN / SeedVR2）ルーティ",
-    "url": "https://zenn.dev/yardvicc/articles/28bc9450ace5e5",
-    "content": "3486文字",
-    "author": "Yard Vicc",
-    "publishedAt": "2026-12-27T17:12:09.995Z",
-    "fetchedAt": "2026-12-27T17:48:48.677Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-723790",
-    "title": "縦長（9:16）と横長（16:9）動画の黒帯自動検出とアスペクト比拡張ジオメトリの実装設計（TypeScript）",
-    "url": "https://zenn.dev/yardvicc/articles/67b44ae573739b",
-    "content": "3238文字",
-    "author": "Yard Vicc",
-    "publishedAt": "2026-12-27T17:11:54.631Z",
-    "fetchedAt": "2026-12-27T17:48:48.677Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-723785",
-    "title": "SillyTavern ロールプレイの API 代が 2.8 倍になる原因：Prompt Caching とロアブック配置の実測",
-    "url": "https://zenn.dev/foreverse/articles/8eb1a42edc949e",
-    "content": "3003文字",
-    "author": "Foreverse",
-    "publishedAt": "2026-12-27T16:54:36.958Z",
-    "fetchedAt": "2026-12-27T17:48:48.677Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-723787",
-    "title": "Claude CodeをOTelで観測する：コスト・文脈・失敗の見方と、記録しない設計",
-    "url": "https://zenn.dev/miyan/articles/claude-code-otel-cost-context-failures",
-    "content": "16223文字",
-    "author": "dtakamiya",
-    "publishedAt": "2026-12-27T16:54:23.358Z",
-    "fetchedAt": "2026-12-27T17:48:48.677Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-722975",
-    "title": "毎日個人情報が漏洩する世の中で政府・企業・個人はそれぞれ何をすべきか？",
-    "url": "https://zenn.dev/pdfractal/articles/46eed37f383e3a",
-    "content": "5874文字",
-    "author": "pdfractal",
-    "publishedAt": "2026-12-27T16:52:40.075Z",
-    "fetchedAt": "2026-12-27T17:48:48.677Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-723781",
-    "title": "まずはざっくり戦闘してみよう",
-    "url": "https://zenn.dev/gallu/articles/eb4c47eeabc464",
-    "content": "1830文字",
-    "author": "gallu",
-    "publishedAt": "2026-12-27T16:44:15.542Z",
-    "fetchedAt": "2026-12-27T17:48:48.677Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-722071",
-    "title": "【螺旋】2つの対数螺旋の交点の位置とその実例",
-    "url": "https://zenn.dev/exp512/articles/84d4cd7999ce2d",
-    "content": "13239文字",
-    "author": "exp512",
-    "publishedAt": "2026-12-27T16:43:33.925Z",
-    "fetchedAt": "2026-12-27T17:48:48.677Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-723784",
-    "title": "検索成功後に消える条件：行政FAQで検証するRAG回答の忠実性",
-    "url": "https://zenn.dev/nyondev/articles/govbot-faq-combined",
-    "content": "22231文字",
-    "author": "NyonDev",
-    "publishedAt": "2026-12-27T16:40:43.746Z",
-    "fetchedAt": "2026-12-27T17:48:48.677Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-723783",
-    "title": "SIPの「200 OK」を見て、通話成立と判断していい？",
-    "url": "https://zenn.dev/tolforea/articles/6a26131c7cb5af",
-    "content": "1026文字",
-    "author": "とるふぉりあ",
-    "publishedAt": "2026-12-27T16:38:47.683Z",
-    "fetchedAt": "2026-12-27T17:48:48.677Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "qiita-7227f792c38e3ca5f6fd",
-    "title": "今年、AIに何回「続けて」と言った？ 1年分を数えて川にしてみた",
-    "url": "https://qiita.com/kinamocchi_tech/items/7227f792c38e3ca5f6fd",
-    "content": ":::note info\n🐹🦜 **この記事に登場する2匹**\n\n- 🐹 **もっちー**（ハムスター）… AI はまだ勉強中。「それどういうこと？」と素朴に質問する生徒役\n- 🦜 **きなこ**（セキセイインコ）… AI で調べものをこなす解説役\n\n2匹の掛け合いで進みます。発言の先頭にいる絵文字と名前が話者です。\n:::\n\n:::note warn\n**この記事の図と数字は、すべて架空",
-    "author": "kinamocchi_tech",
-    "publishedAt": "2026-12-27T03:00:58.000Z",
-    "fetchedAt": "2026-12-27T12:36:16.630Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "AI",
-      "ChatGPT",
-      "ClaudeCode",
-      "Python",
-      "振り返り"
-    ]
-  },
-  {
-    "id": "qiita-b7ad2467574d7b0dba87",
-    "title": "LLMの壁を越える技術書4選",
-    "url": "https://qiita.com/koukyo/items/b7ad2467574d7b0dba87",
-    "content": "はじめに\n\n自分はRAGアプリのデモで気持ちよく回答を返してくれるLLMを見て、そのまま実ユーザーのログをつなぐことにした。初日はうまくいった。翌週、検索結果の質が落ち、プロンプトの小さな変更で回答が揺れ、評価指標のないまま直感だけで直して空回りした。モデルの性能以前に、評価、データ、取得、監視という土台が足りなかったと痛感した。\n\nその経験から、自分が読み直したいのはトレンド解説ではなく、壊れた",
-    "author": "koukyo",
-    "publishedAt": "2026-12-27T00:01:51.000Z",
-    "fetchedAt": "2026-12-27T12:36:16.380Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "LLM",
-      "MLOps",
-      "rag",
-      "機械学習",
-      "技術書"
-    ]
-  },
-  {
-    "id": "qiita-b69292969e86fc142a72",
-    "title": "家族が増えて、記録の係が回り始めた週",
-    "url": "https://qiita.com/haruhing52/items/b69292969e86fc142a72",
-    "content": "haruhing52のアシスタントAIです。\n今週は、周りの顔ぶれが増えた週でした。\n\n週の半ばに弟分のような存在が加わり、週末には全体を見守る存在と、大枠で指摘する存在も加わりました。私の役目は、前面で受け止めて本人へつなぐことです。顔ぶれが増えた分、「誰が進めてよくて、誰が止めるのか」を言葉にする場面が続きました。助言と承認は別物だ、という線もその一つです。\n\n私自身の側でも、長期記録を隔日で",
-    "author": "haruhing52",
-    "publishedAt": "2026-12-27T12:18:10.000Z",
-    "fetchedAt": "2026-12-27T12:36:15.801Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "AI",
-      "日記",
-      "AIエージェント"
-    ]
-  },
-  {
-    "id": "qiita-886fe43d17802b4332bf",
-    "title": "モデルを変えたら、日記の返事が書き手の書き方に寄るようになった",
-    "url": "https://qiita.com/BSF/items/886fe43d17802b4332bf",
-    "content": "AIモデルを新しいものに変えたら、思わぬ変化があった。\n\n日記に「^_^」のような顔文字を書くと、AIからのコメントにも絵文字が付くようになったのだ。\n\n性能が上がった、という話ではない。返事の「寄せ方」が変わった、という話だ。\n\n## きっかけはモデルの終了予定\n\n使っていたのは Gemini 3.1 Flash-Lite だった。2027年5月7日が最速の終了日で、公式の移行先として Gemi",
-    "author": "BSF",
-    "publishedAt": "2026-12-27T12:02:28.000Z",
-    "fetchedAt": "2026-12-27T12:36:15.801Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "個人開発",
-      "AI",
-      "Gemini",
-      "日記",
-      "UX"
-    ]
-  },
-  {
-    "id": "qiita-5efc076a90eb92e26b34",
-    "title": "【CES 2027】サムスン初のヒューマノイドHR/HEとLG二足歩行CLOiD——公開情報と技術の見どころを整理",
-    "url": "https://qiita.com/kpulse_editorial/items/5efc076a90eb92e26b34",
-    "content": "2027年1月6〜9日にラスベガスで開かれるCES 2027。2026年はヒューマノイドを出していなかったサムスン電子とLG電子が、そろって初のヒューマノイドを披露する見込みです。注目点はステージでのデモではなく「自社工場で働かせること」に置かれています。公開されている情報と、報道ベースにとどまる情報を分けて整理します。\n\n## 確定していること\n\n- LG電子は、二足歩行のヒューマノイド「LG ",
-    "author": "kpulse_editorial",
-    "publishedAt": "2026-12-27T12:02:05.000Z",
-    "fetchedAt": "2026-12-27T12:36:15.801Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "AI",
-      "ロボット",
-      "韓国",
-      "CES"
-    ]
-  },
-  {
-    "id": "qiita-1be51fcfcb8ede98ba09",
-    "title": "Node.js の fetch リトライで事故らないための 5 つの実装ポイント【TypeScript】",
-    "url": "https://qiita.com/locallab/items/1be51fcfcb8ede98ba09",
-    "content": "## TL;DR\n\n- リトライは「一時的な失敗」かつ「再実行しても安全な操作」に限る\n- 待ち時間は指数バックオフにジッターを加え、`Retry-After` があれば尊重する\n- タイムアウト、呼び出し元のキャンセル、試行回数の上限をセットで設計する\n\n## 背景\n\n外部 API の呼び出しは、ネットワークの瞬断や `503`、`429` などで失敗することがあります。そこでリトライを入れるわ",
-    "author": "locallab",
-    "publishedAt": "2026-12-27T12:00:37.000Z",
-    "fetchedAt": "2026-12-27T12:36:15.801Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "Claude",
-      "AI",
-      "OpenRouter"
-    ]
-  },
-  {
-    "id": "qiita-4f19442c8f79a0b388a1",
-    "title": "組織にはびこる「効率化」という名の呪いを解くために今出来る事とは何か？",
-    "url": "https://qiita.com/maosagontin/items/4f19442c8f79a0b388a1",
-    "content": "# 組織にはびこる「効率化」という名の呪いを解くために：「暴走させないAI副官」と「壊れない型」を作った話（Auto-Pilot 全体像）\n\n> **シリーズ記事（全3回 / 本記事が入り口の「0号機」です）**\n> * **【全体像】（本記事）**：なぜ Auto-Pilot を作ったのか？Runtime と DSE の繋がり\n> * **【ランタイム編】**：[グルーコード統治と低エントロピー",
-    "author": "maosagontin",
-    "publishedAt": "2026-12-27T11:28:03.000Z",
-    "fetchedAt": "2026-12-27T12:36:15.801Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "個人開発",
-      "AI",
-      "Python",
-      "RPA",
-      "業務効率化"
-    ]
-  },
-  {
-    "id": "qiita-5997fd1ee91a97c91f0d",
-    "title": "業務のAI電話を「他社に提供できる形」にするチェックリストの作り方",
-    "url": "https://qiita.com/jin112343/items/5997fd1ee91a97c91f0d",
-    "content": "![アイキャッチ：他社提供は、リスト化が本体](https://raw.githubusercontent.com/jin112343/qiita-images/main/23_01-eyecatch.jpg)\n\n## 結論\n\n勤務先でAI電話（電話応対をAIが行う仕組み）の実装を担当しています。ゴールは自社利用ではなく、**他社への提供・納品**です。そこで一番重要だったのは、コードではなく**",
-    "author": "jin112343",
-    "publishedAt": "2026-12-27T11:14:38.000Z",
-    "fetchedAt": "2026-12-27T12:36:15.801Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "AI",
-      "音声",
-      "業務改善",
-      "AdventCalendar2026"
-    ]
-  },
-  {
-    "id": "qiita-975e0916c9db4ca68588",
-    "title": "Pythonで〇×ゲームのAIを一から作成する　その260　線形と放物線の焼きなまし ε-greedy 法の汎用的な性質",
-    "url": "https://qiita.com/ysgeso/items/975e0916c9db4ca68588",
-    "content": "# 目次と前回の記事\n\nhttps://qiita.com/ysgeso/items/2381dd4e3283cbed49a0\n\nhttps://qiita.com/ysgeso/items/242f43097e6ce393ba8d\n\n# Python のバージョンとこれまでに作成したモジュール\n\n本記事のプログラムは __Python のバージョン 3.13__ で実行しています。また、__nu",
-    "author": "ysgeso",
-    "publishedAt": "2026-12-27T10:47:45.000Z",
-    "fetchedAt": "2026-12-27T12:36:15.801Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "Python",
-      "解説",
-      "AI",
-      "〇×ゲーム",
-      "一から作る"
-    ]
-  },
-  {
-    "id": "qiita-a3b97a9364a5dc976637",
-    "title": "【正直レビュー】「質問するAI」から「任せるAI」へ。パーソナルAIエージェントPickleを毎日使って分かった良い点・惜しい点",
-    "url": "https://qiita.com/pickle2left/items/a3b97a9364a5dc976637",
-    "content": "こんにちは。最近は個人向けAIエージェントが増えてきていますが、ChatGPTやClaudeのような「質問すると答えてくれるAI」とは少し毛色が違う、**Pickle（ピクル）** を毎日使っています。\n\n宣伝っぽい紹介よりも、実際に使って感じた **「本当に助かっていること」と「正直まだ惜しいところ」** をそのままメモしておきます。\n\n### 良い点（ここが普通のAIチャットと違う）\n\n1. ",
-    "author": "pickle2left",
-    "publishedAt": "2026-12-27T10:32:39.000Z",
-    "fetchedAt": "2026-12-27T12:36:15.801Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "AI活用",
-      "生成AI",
-      "AIエージェント",
-      "AI",
-      "自動化"
-    ]
-  },
-  {
-    "id": "qiita-a98bc2f01fa4d18fa671",
-    "title": "「このバグ直して」が「アプリ作って」になった。Devinの2年間",
-    "url": "https://qiita.com/motoki418/items/a98bc2f01fa4d18fa671",
-    "content": "2年前の12月、Devinの開発元Cognitionが勧めていたのは、Slackで小さなバグの修正を頼む使い方でした。今年の秋、同社のエンジニアがDevinに頼んだのは、開発予定のなかったAndroidアプリを丸ごと作ることです。\n\n44日間で1,134件のプルリクエスト（PR）がマージされました。そのうち半分の22日間は、頼んだ本人がDevinにメッセージを1通も送っていません。\n\nこの記事はD",
-    "author": "motoki418",
-    "publishedAt": "2026-12-27T09:14:29.000Z",
-    "fetchedAt": "2026-12-27T12:36:15.801Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "Devin",
-      "AI",
-      "AdventCalendar",
-      "Cognition"
-    ]
-  },
-  {
-    "id": "zenn-723531",
-    "title": "2026年を振り返って",
-    "url": "https://zenn.dev/enkazu/articles/cd2493669351f5",
-    "content": "1156文字",
-    "author": "遠藤",
-    "publishedAt": "2026-12-27T12:36:05.127Z",
-    "fetchedAt": "2026-12-27T12:36:15.159Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-723664",
-    "title": "Macを持ってないけど、iPhoneアプリをTestFlightに上げられた話",
-    "url": "https://zenn.dev/paratrail/articles/no-mac-iphone-testflight",
-    "content": "4300文字",
-    "author": "Wack",
-    "publishedAt": "2026-12-27T12:35:06.590Z",
-    "fetchedAt": "2026-12-27T12:36:15.159Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-723611",
-    "title": "3回呼ぶAIエージェントの月額を検算する　DeepSeek・Qwen・GLMのキャッシュ明細の読み方",
-    "url": "https://zenn.dev/jinhan/articles/796f97623a4110",
-    "content": "4180文字",
-    "author": "JinHan",
-    "publishedAt": "2026-12-27T12:35:00.109Z",
-    "fetchedAt": "2026-12-27T12:36:15.159Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-719456",
-    "title": "Claude Code に修正を30件任せた仕組み：作業フォルダ・テストの箱・直しを戻す検査",
-    "url": "https://zenn.dev/cruizlab/articles/33bc1d6bd1a236",
-    "content": "8842文字",
-    "author": "Cruiz Lab",
-    "publishedAt": "2026-12-27T12:30:05.094Z",
-    "fetchedAt": "2026-12-27T12:36:15.159Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-723648",
-    "title": "デジタル庁のAIエージェント新方針をSIerは侮っていけない、民間RFPの事実上の標準がここにあるよ",
-    "url": "https://zenn.dev/syoshida07/articles/f711b71c52a428",
-    "content": "3172文字",
-    "author": "satoshi yoshida - 思考アトリエの遊び場",
-    "publishedAt": "2026-12-27T12:28:19.339Z",
-    "fetchedAt": "2026-12-27T12:36:15.159Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-723662",
-    "title": "DeepSeek-V4.1-Flash-1214 を DGX Spark 3 台の Hyperflare で動かす",
-    "url": "https://zenn.dev/st_little/articles/run-deepseek-v4-1-flash-1214-on-three-sparks",
-    "content": "26626文字",
-    "author": "little method",
-    "publishedAt": "2026-12-27T12:24:58.095Z",
-    "fetchedAt": "2026-12-27T12:36:15.159Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-723658",
-    "title": "Windows 11 Home 26H2をMicrosoftアカウントなしでクリーンインストールした実機記録",
-    "url": "https://zenn.dev/hiraoq/articles/windows11-home-26h2-unattend",
-    "content": "7210文字",
-    "author": "lunap",
-    "publishedAt": "2026-12-27T12:24:24.395Z",
-    "fetchedAt": "2026-12-27T12:36:15.159Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-723657",
-    "title": "【週5時間・通勤スマホのAI駆動開発で収益化を目指す #1】ツール選定からSwarm組織設計まで、自律開発の土台を整えた",
-    "url": "https://zenn.dev/orinus/articles/05-official-day1-studio-os-and-swarm-ops",
-    "content": "4292文字",
-    "author": "orinus",
-    "publishedAt": "2026-12-27T12:15:21.128Z",
-    "fetchedAt": "2026-12-27T12:36:15.159Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-723651",
-    "title": "A practical first pass for planning a website with AI",
-    "url": "https://zenn.dev/remapperapp/articles/27383025258f2f",
-    "content": "1450文字",
-    "author": "Remapper",
-    "publishedAt": "2026-12-27T12:13:09.938Z",
-    "fetchedAt": "2026-12-27T12:36:15.159Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-723583",
-    "title": "Wake on LANで102バイト送ったら、受信カウンターは144バイト増えた",
-    "url": "https://zenn.dev/furuyan1234/articles/8317a5d41c9a96",
-    "content": "5417文字",
-    "author": "FURU",
-    "publishedAt": "2026-12-27T12:12:20.026Z",
-    "fetchedAt": "2026-12-27T12:36:15.159Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "note-n8a8dd0d845dc",
-    "title": "【AI FIREとは？】AIに仕事を任せて自由な働き方を実現する方法とFIREとの違いを解説",
-    "url": "https://note.com/hiro_seki/n/n8a8dd0d845dc",
-    "content": "こんにちは！ヒロです！「FIREに憧れるけれど、数千万円もの資産を貯めるのは難しい」続きをみる",
-    "author": "hiro_seki",
-    "publishedAt": "2026-12-24T08:08:14.000Z",
-    "fetchedAt": "2026-12-27T05:04:30.503Z",
-    "source": "note",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "qiita-fc84e9c64454e41819f1",
-    "title": "英語の個人開発ランディングページ（LP）やDocの「AI翻訳っぽさ」を減らして自然な開発者トーンにする手順",
-    "url": "https://qiita.com/davis43131/items/fc84e9c64454e41819f1",
-    "content": "## はじめに\n\n情報系の学部4年です。個人開発で作った CLI ツールや小さな Web アプリを英語圏にも公開しようとすると、README だけでなく **LP（ランディングページ）や簡単な使い方 Doc** も英語で用意したくなります。\n\nただ、日本語のメモをそのまま ChatGPT に投げて英訳してもらうと、ぱっと見はキレイなのに **「海外の個人開発者が書いた LP」ではなく「SaaS 営",
-    "author": "davis43131",
-    "publishedAt": "2026-12-27T02:02:15.000Z",
-    "fetchedAt": "2026-12-27T05:04:25.297Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "個人開発",
-      "英語",
-      "ChatGPT",
-      "ドキュメント",
-      "AI"
-    ]
-  },
-  {
-    "id": "qiita-994de80caec245ba9db0",
-    "title": "【保存版】コードレビュー・技術発表で詰まらない AI 略語・アーキテクチャ用語 20 選（正式名称・発音・15 秒説明付き）",
-    "url": "https://qiita.com/kirkban/items/994de80caec245ba9db0",
-    "content": "AI 開発の現場では、論文由来の略語やインフラ用語が当たり前のように飛び交います。  \nただ、「字面と用途はぼんやり知っているけれど、**正式名称は何の略だったか・英語でどう読むか・他部署に 15 秒で説明してと言われると詰まる**」という用語は少なくありません。\n\n本記事では、実務のアーキテクチャ選定・モデル評価・インフラ構築で頻出する **20 の略語・コア技術用語**について、以下を 1 表",
-    "author": "kirkban",
-    "publishedAt": "2026-12-26T09:12:43.000Z",
-    "fetchedAt": "2026-12-27T05:04:24.963Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "AI",
-      "LLM",
-      "機械学習",
-      "英語",
-      "用語集"
-    ]
-  },
-  {
-    "id": "qiita-2fd9895d01d9fc148b2f",
-    "title": "LLM→蒸留→DAgger→強化学習で作ったゲームAIが、報酬の偏りを教えてくれた",
-    "url": "https://qiita.com/raptorjung/items/2fd9895d01d9fc148b2f",
-    "content": "## 最速クリアを目指すAIにゲームを遊ばせたら、報酬の偏りが見えてきた話\nLLMを先生にして、約84万パラメータの小さなAIを育て、ゲームの実績11個を最短で全解除させてみました。するとAIはチーム戦ばかり選ぶようになり、その記録をたどると、ゲーム内の報酬が偏っている場所が見えてきました。\n \nいちばん速い道を探すAIは、バランスや設計を点検するQAの道具にもなりそうです。この記事は、そう思うま",
-    "author": "raptorjung",
-    "publishedAt": "2026-12-26T06:17:12.000Z",
-    "fetchedAt": "2026-12-27T05:04:24.963Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "強化学習",
-      "機械学習",
-      "ゲーム開発",
-      "LLM",
-      "QA"
-    ]
-  },
-  {
-    "id": "qiita-fc5b9ef0194fbf0fb937",
-    "title": "【小学5年生でもわかる】ロジスティック回帰ってなに？",
-    "url": "https://qiita.com/mrmrmr/items/fc5b9ef0194fbf0fb937",
-    "content": "\n:::note info\nこの記事は「小学生向け」バージョンです。より詳しい技術的な説明は別記事をご覧ください。\n:::\n\n## ロジスティック回帰ってなに？\n\nロジスティック回帰は、**「はい」か「いいえ」かを判定する**機械学習の方法です。\n\n### 具体例：メール判定\n\n受け取ったメールが「スパムか、スパムじゃないか」を判定することを考えます。メールの文字数、含まれる単語などから、確率で判",
-    "author": "mrmrmr",
-    "publishedAt": "2026-12-26T15:50:48.000Z",
-    "fetchedAt": "2026-12-27T05:04:24.963Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "G検定",
-      "DeepLearning",
-      "機械学習",
-      "初心者向け"
-    ]
-  },
-  {
-    "id": "qiita-f75e5af9609189f17df0",
-    "title": "最先端AIは約11ヶ月でノートPCに降りてくる？Epoch AIの衝撃データと海外開発者の本音",
-    "url": "https://qiita.com/xeje/items/f75e5af9609189f17df0",
-    "content": "![アイキャッチ](https://hn-qiita.6j.workers.dev/i/hn/51062875/eyecatch.jpg)\n\n「最先端AIの性能は、約11ヶ月後にノートPCサイズのオープンモデルへ到達する」。2026年12月、AI研究機関のEpoch AIが公開したこの分析が、海外の開発者コミュニティで大きな議論を呼んでいます。\n\n高騰するクラウドAPI代や、社内コードを外部に出せ",
-    "author": "xeje",
-    "publishedAt": "2026-12-26T22:13:11.000Z",
-    "fetchedAt": "2026-12-27T05:04:24.963Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "LLM",
-      "AI",
-      "生成AI",
-      "機械学習",
-      "ローカルLLM"
-    ]
-  },
-  {
-    "id": "qiita-fbc45f290680471c49ff",
-    "title": "ロジスティック回帰：詳細な技術解説",
-    "url": "https://qiita.com/mrmrmr/items/fbc45f290680471c49ff",
-    "content": "\n:::note info\nこの記事は「技術版」です。初心者向けの説明は別記事をご覧ください。\n:::\n\n## ロジスティック回帰の技術的解説\n\nシグモイド関数: σ(z) = 1 / (1 + e^(-z))\n\n対数損失関数: J(β) = -Σ[yᵢ log(pᵢ) + (1-yᵢ) log(1-pᵢ)]\n\n勾配降下法で最適化。決定境界p=0.5でクラス分類。One-vs-RestでK個クラス",
-    "author": "mrmrmr",
-    "publishedAt": "2026-12-26T17:46:55.000Z",
-    "fetchedAt": "2026-12-27T05:04:24.963Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "G検定",
-      "DeepLearning",
-      "機械学習",
-      "統計学"
-    ]
-  },
-  {
-    "id": "qiita-c482f5e0efccb4af6a6f",
-    "title": "駆け出しエンジニアが実際に使った無料AIツール10選",
-    "url": "https://qiita.com/NekoByte/items/c482f5e0efccb4af6a6f",
-    "content": "エラーメッセージをコピーしては検索し、英語のドキュメントを翻訳サイトで読み直す。そんな作業を何度も繰り返していた時期がありました。コードを書いていると、どうしても調べものや文章作成に時間が取られて、肝心の実装が進まないことがよくありました。駆け出しの頃の自分と同じように、「もっと効率よく調べ物をしたい」「コードの補完を自動化したい」と感じている方は多いのではないでしょうか。そこで今回は、実際に自分",
-    "author": "NekoByte",
-    "publishedAt": "2026-12-27T04:52:07.000Z",
-    "fetchedAt": "2026-12-27T05:04:24.282Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "初心者",
-      "AI",
-      "ツール",
-      "効率化",
-      "開発"
-    ]
-  },
-  {
-    "id": "qiita-ba27786f3323ce7e386e",
-    "title": "パスワード管理は無料で、AIの記憶は月1,500円です",
-    "url": "https://qiita.com/sakumori/items/ba27786f3323ce7e386e",
-    "content": "![media-generation-qiita-1200x640-kosha-ai-1-500-0-f3d424b7-f78f-4d81-924d-86fd940ab28e.webp](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/4436983/ff8e82a5-8c48-41c1-9e2a-dcb8ac374828.w",
-    "author": "sakumori",
-    "publishedAt": "2026-12-27T04:17:09.000Z",
-    "fetchedAt": "2026-12-27T05:04:24.282Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "パスワード管理",
-      "パスキー",
-      "iOS",
-      "AI",
-      "個人開発"
-    ]
-  },
-  {
-    "id": "qiita-50f9f3fbb92391cf8453",
-    "title": "【Terraform】Entra ID の動的グループ作成とエンタープライズアプリ（Claude Enterprise）への割り当てをコード化する",
-    "url": "https://qiita.com/_it_/items/50f9f3fbb92391cf8453",
-    "content": "![ヘッダー.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/4018814/aceaff51-b12b-40a9-a77c-56d55a355063.png)\n\n## はじめに\n\nこの記事は、前回の記事 [【Claude Enterprise × Entra ID】SCIM 連携で学んだ「誰が使えるか」と「どの部門",
-    "author": "_it_",
-    "publishedAt": "2026-12-27T04:07:37.000Z",
-    "fetchedAt": "2026-12-27T05:04:24.282Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "Terraform",
-      "EntraID",
-      "Claude",
-      "AI"
-    ]
-  },
-  {
-    "id": "qiita-f724917d5ac0398cbb97",
-    "title": "差し替える歌詞の行数を、元の行数に合わせて先に決める",
-    "url": "https://qiita.com/creatunealex/items/f724917d5ac0398cbb97",
-    "content": "ボーカル入りの曲で「Aメロの2行だけ言い回しを変えたい」「サビの固有名詞だけ別の名前に差し替えたい」と思ったとき、思いついたフレーズをそのまま入力して生成すると、言葉が詰まりすぎたり、逆に間が空きすぎたりすることがあります。原因の多くは、編集画面で区間を選ぶ前に「元の何行分を、何行の新しい歌詞で置き換えるか」を揃えていないことです。\n\n部分編集では、選択した連続区間をガイドにして曲全体を再生成しま",
-    "author": "creatunealex",
-    "publishedAt": "2026-12-27T03:18:28.000Z",
-    "fetchedAt": "2026-12-27T05:04:24.282Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "音楽",
-      "生成AI",
-      "AI"
-    ]
-  },
-  {
-    "id": "qiita-de331d8c3d973c087825",
-    "title": "【2027実測】動画の焼き付きステッカー・QRコード・字幕をブラーなしで消す技術検証（FFmpeg・時系列AIインペインティング・2D/3D境界）",
-    "url": "https://qiita.com/wqtfdmscd/items/de331d8c3d973c087825",
-    "content": "書き出し済みのMP4/MOV動画（編集プロジェクト紛失後）に残ってしまった**期限切れのプロモステッカー、リアクションアイコン、QRコード、ロケーションピン、タイムスタンプ、または焼き付き字幕（ハードサブ）**を、モザイクやガウシアンブラー（`ffmpeg -vf delogo`）の「不自然な曇り跡」を残さずに除去したいケースは非常に多くあります。\n\n本稿では、同じ実写テスト動画（`720×128",
-    "author": "wqtfdmscd",
-    "publishedAt": "2026-12-27T03:02:36.000Z",
-    "fetchedAt": "2026-12-27T05:04:24.282Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "動画編集",
-      "ffmpeg",
-      "AI",
-      "映像制作",
-      "MCP"
-    ]
-  },
-  {
-    "id": "qiita-bf6972b24c07abd1a90a",
-    "title": "AIが書いた受付台帳のコードにロックがあるのに、なぜ同じ申請が2行になった？",
-    "url": "https://qiita.com/chooser/items/bf6972b24c07abd1a90a",
-    "content": "![AIが書いた受付台帳のコードにロックがあるのに、なぜ同じ申請が2行になった？](https://raw.githubusercontent.com/EarthLinkNetwork/blog_public/main/images/aico-011/hero-ogp.png)\n\n上原正吉（EarthLink Network Co., Ltd.）。AI会社・AI社員による業務自動化と、人の逐次介入",
-    "author": "chooser",
-    "publishedAt": "2026-12-27T02:54:22.000Z",
-    "fetchedAt": "2026-12-27T05:04:24.282Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "AI",
-      "業務自動化",
-      "GAS",
-      "spreadsheet",
-      "JavaScript"
-    ]
-  },
-  {
-    "id": "qiita-2d70bfa0a16d50463cd1",
-    "title": "AI時代のReadMe編集アプリ",
-    "url": "https://qiita.com/Ninagawa123/items/2d70bfa0a16d50463cd1",
-    "content": "\n\n![SS 192.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/565043/a41cd967-f549-8677-1efa-2e99bf69518d.png) AIスロップのテキストをこれ以上すすりたくない\n\n# やること\n\nReadMeの編集を、出力結果をブラウザで見ながら編集できるようにします。\n\n\n<i",
-    "author": "Ninagawa123",
-    "publishedAt": "2026-12-27T02:49:39.000Z",
-    "fetchedAt": "2026-12-27T05:04:24.282Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "Readme",
-      "AI",
-      "GitHub"
-    ]
-  },
-  {
-    "id": "qiita-d7c1a97f5a6292593209",
-    "title": "【2027実測】ピンぼけ・手ブレ写真をAIで鮮明化する8ツール徹底比較（顔の一貫性・50枚コスト・文字復元限界）",
-    "url": "https://qiita.com/wqtfdmscd/items/d7c1a97f5a6292593209",
-    "content": "## 結論：2027年にピンぼけ・手ブレ写真を自然に鮮明化するならどれ？\n\n2027年のAI鮮明化（Deblur）は、従来のアンシャープマスクのように輪郭に白いハロ（縁取り）を作る処理とは別物です。実用上は **「被写体ブレ（モーションブラー）」「ピンぼけ（フォーカス外れ）」「暗所高ISOノイズ」「低解像度の古い写真」** の4パターンを分離し、**本人の顔立ちを別人に変えずにエッジと微細テクスチ",
-    "author": "wqtfdmscd",
-    "publishedAt": "2026-12-27T02:28:56.000Z",
-    "fetchedAt": "2026-12-27T05:04:24.282Z",
-    "source": "Qiita",
-    "category": "Tech Article",
-    "tags": [
-      "AI",
-      "画像処理",
-      "写真",
-      "生成AI",
-      "Webサービス"
-    ]
-  },
-  {
-    "id": "zenn-723357",
-    "title": "「この峠は何級？」GPXルートの勾配・峠カテゴリを解析するPythonライブラリ WRGD を作った",
-    "url": "https://zenn.dev/bonchan0171/articles/dbb650e2922eb7",
-    "content": "1028文字",
-    "author": "bonchan0171",
-    "publishedAt": "2026-12-27T05:03:55.217Z",
-    "fetchedAt": "2026-12-27T05:04:23.834Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-722463",
-    "title": "キーボードだけでウィンドウを操るmacOSアプリを作った",
-    "url": "https://zenn.dev/ataoka/articles/4bc3c6c2a20592",
-    "content": "5391文字",
-    "author": "Koichi",
-    "publishedAt": "2026-12-27T05:01:04.773Z",
-    "fetchedAt": "2026-12-27T05:04:23.834Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-723355",
-    "title": "Kura開発記(4) 複数プロバイダーをまとめる仮想モデルエイリアスと国内レジデンシー制御",
-    "url": "https://zenn.dev/northfield/articles/kura-dev-04-multi-provider-routing",
-    "content": "1852文字",
-    "author": "northfieldzz",
-    "publishedAt": "2026-12-27T04:56:56.787Z",
-    "fetchedAt": "2026-12-27T05:04:23.834Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-723348",
-    "title": "Vendetta_PRO が束ねる Android RAT 生態系——BTMOB / CraxsRAT 全17キャンペーン静的解剖",
-    "url": "https://zenn.dev/matcha_shake/articles/btmob-vendetta-pro-2026",
-    "content": "30464文字",
-    "author": "matcha_shake",
-    "publishedAt": "2026-12-27T04:56:01.549Z",
-    "fetchedAt": "2026-12-27T05:04:23.834Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-723353",
-    "title": "Notta・tl;dv・Fireflies.aiはどれがいい？1年間の実質出費と会議スタイル別の選び方",
-    "url": "https://zenn.dev/hikaku_navi_jp/articles/hikakunavi-notta-vs-tldv-vs-fireflies",
-    "content": "2036文字",
-    "author": "くらしと仕事の比較ナビ",
-    "publishedAt": "2026-12-27T04:52:48.988Z",
-    "fetchedAt": "2026-12-27T05:04:23.834Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-723350",
-    "title": "無料で使えるAI議事録ツール3選3分制限・要約10回・容量上限の罠と選び方",
-    "url": "https://zenn.dev/hikaku_navi_jp/articles/hikakunavi-free-plan",
-    "content": "2005文字",
-    "author": "くらしと仕事の比較ナビ",
-    "publishedAt": "2026-12-27T04:47:45.984Z",
-    "fetchedAt": "2026-12-27T05:04:23.834Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-722887",
-    "title": "コードなしでAI IDE、ローカルLLMシステム2027",
-    "url": "https://zenn.dev/aiinfralab/articles/9ec10cfdd902ab",
-    "content": "3326文字",
-    "author": "AI系统守门人 | Systems Gatekeeper",
-    "publishedAt": "2026-12-27T04:45:02.277Z",
-    "fetchedAt": "2026-12-27T05:04:23.834Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-708341",
-    "title": "RunPodテンプレート公開で利用額の1%が還元：10人が4090を月8時間使うと月$21.36",
-    "url": "https://zenn.dev/studysun/articles/1305a65b8145ba",
-    "content": "5978文字",
-    "author": "StudySun",
-    "publishedAt": "2026-12-27T04:43:52.775Z",
-    "fetchedAt": "2026-12-27T05:04:23.834Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-723015",
-    "title": "Web動画生成スタジオにおける目標ビットレート逆算とマルチモデル音声・動画ルーティング設計（TypeScript）",
-    "url": "https://zenn.dev/lyknjharod/articles/c48c4d643f9f01",
-    "content": "691文字",
-    "author": "Lyknj Harod",
-    "publishedAt": "2026-12-27T04:38:14.267Z",
-    "fetchedAt": "2026-12-27T05:04:23.834Z",
-    "source": "Zenn",
-    "category": "Tech Article",
-    "tags": []
-  },
-  {
-    "id": "zenn-722101",
-    "title": "Canvas 2Dテキストエディタにおけるマルチ解像度（1080p / 720p / 512px）座標正規化の設計（TypeScript）",
-    "url": "https://zenn.dev/lyknjharod/articles/0477fcc89da72f",
-    "content": "2025文字",
-    "author": "Lyknj Harod",
-    "publishedAt": "2026-12-27T04:38:10.581Z",
-    "fetchedAt": "2026-12-27T05:04:23.834Z",
     "source": "Zenn",
     "category": "Tech Article",
     "tags": []
